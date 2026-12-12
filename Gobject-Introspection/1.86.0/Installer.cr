@@ -9,6 +9,7 @@ class Target < ISM::Software
         super
 
         runMesonCommand(arguments:  "setup --reconfigure    \
+                                    -Dpython=/usr/bin/python3 \
                                     --prefix=/usr           \
                                     --buildtype=release     \
                                     ..",
