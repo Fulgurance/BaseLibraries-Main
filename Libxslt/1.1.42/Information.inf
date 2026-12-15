@@ -17,18 +17,16 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Docbook-Xml
     description: Enable docbook-xml support
-    active: false
     dependencies:
         @Xml-Main:Docbook-Xml>=4.5.0
     kernelDependencies:
 
     name: Docbook-Xsl-Nons
     description: Enable docbook-xsl-nons support
-    active: false
     dependencies:
         @Xml-Main:Docbook-Xsl-Nons>=1.79.2
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

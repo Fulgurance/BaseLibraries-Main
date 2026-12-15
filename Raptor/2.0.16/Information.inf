@@ -17,11 +17,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Icu
     description: Enable icu support
-    active: false
     dependencies:
         @NetworkingLibraries-Main:Icu>=73.2.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

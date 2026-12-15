@@ -16,11 +16,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Boost
     description: Enable boost support
-    active: false
     dependencies:
         @BaseLibraries-Main:Boost>=1.83.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

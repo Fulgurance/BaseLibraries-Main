@@ -16,39 +16,34 @@ KERNELDEPENDENCIES
 OPTIONS
     name: BerkeleyDb
     description: Enable berkeleydb support
-    active: false
     dependencies:
         @DatabaseLibraries-Main:BerkeleyDb>=5.3.28
     kernelDependencies:
 
     name: Libiodbc
     description: Enable libiodbc support
-    active: false
     dependencies:
         @DatabaseLibraries-Main:Libiodbc>=3.52.15
     kernelDependencies:
 
     name: Sqlite
     description: Enable sqlite support
-    active: false
     dependencies:
         @DatabaseLibraries-Main:Sqlite>=3.42.0
     kernelDependencies:
 
     name: Mariadb
     description: Enable mariadb support
-    active: false
     dependencies:
         @DatabaseLibraries-Main:Mariadb>=10.11.4
     kernelDependencies:
 
     name: Postgresql
     description: Enable postgresql support
-    active: false
     dependencies:
         @DatabaseLibraries-Main:Postgresql>=15.4.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

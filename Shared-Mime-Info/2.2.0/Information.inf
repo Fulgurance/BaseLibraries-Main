@@ -17,11 +17,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Xmlto
     description: Enable xmlto support
-    active: false
     dependencies:
         @Xml-Main:Xmlto>=0.0.28
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

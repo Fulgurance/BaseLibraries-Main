@@ -19,11 +19,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Qt5
     description: Enable qt5 support
-    active: false
     dependencies:
         @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
