@@ -1,0 +1,18 @@
+ID
+    PluginDatastreamQt6
+AUTHOR
+    Nicolas Fella <nicolas.fella@gmx.de>
+DATE
+    2023-10-15
+TITLE
+    Fix plugin datastream in Qt6
+DESCRIPTION
+    Changes lib/plugins/signon-plugins-common/SignOn/blobiohandler.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    a90e5ef3b6b947efbd321f917c96d4318bbd191f53fff3fe15434b5140e7eb23170e321e7362c8f7ecfbbab409d69adaee1fe0c856298716a48e273a836e7c2f
+ORDER
+    20
+STRIPLEVEL
+    1

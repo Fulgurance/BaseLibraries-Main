@@ -1,0 +1,18 @@
+ID
+    QExternC
+AUTHOR
+    Nicolas Fella <nicolas.fella@gmx.de>
+DATE
+    2022-07-05
+TITLE
+    Remove usage of Q_EXTERN_C
+DESCRIPTION
+    Changes lib/plugins/SignOn/authpluginif.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b87bf6dec65dce1abf6bac356eb054d1e86299c52ab41e34793ba6d854d1e813012f2b761064aa5865c6386ff4ef32158120007f263a82349c63e38223682ad3
+ORDER
+    30
+STRIPLEVEL
+    1

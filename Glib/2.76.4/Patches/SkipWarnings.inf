@@ -1,0 +1,16 @@
+ID
+    SkipWarnings
+DATE
+    2017-10-15
+TITLE
+    Adds a capabiility to skip printing warning messages using
+DESCRIPTION
+    Adds a capabiility to skip printing warning messages using
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    0f41e9b57606e430977c765af9ea78b1f7f79f69b108731c45a800e3b5f6046e4e162ebfdd297cc330a3647e21fa7c7ac7f57d0488c1d91b5cc46f3efd6cb5a7
+ORDER
+    10
+STRIPLEVEL
+    1

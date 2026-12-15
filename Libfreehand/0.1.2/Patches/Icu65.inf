@@ -1,0 +1,18 @@
+ID
+    Icu65
+AUTHOR
+    Heiko Becker <heirecka@exherbo.org>
+DATE
+    2019-10-04
+TITLE
+    Add missing semicolon to fix build with icu 65.1
+DESCRIPTION
+    Changes src/lib/libfreehand_utils.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    ff271f6132417940c1269a4df76c956960014e44b15284f5b03e90ed2668517fdd864cd281ceda1d7cc02df46c194c9cefcfd52e71fd7ae6398a81684b976d71
+ORDER
+    10
+STRIPLEVEL
+    1

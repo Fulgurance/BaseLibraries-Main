@@ -1,0 +1,18 @@
+ID
+    Qt6Ci
+AUTHOR
+    Nicolas Fella <nicolas.fella@gmx.de>
+DATE
+    2022-08-01
+TITLE
+    Add Qt6 CI
+DESCRIPTION
+    Changes .gitlab-ci.yml.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3f12fe5295c89535da57ff7ab74cc5afa394370a11e3898b5a4913656027937243b58d5439f1ab177bca0977f55f7b6e873c7122892174a71235ab208d3b8c84
+ORDER
+    90
+STRIPLEVEL
+    1

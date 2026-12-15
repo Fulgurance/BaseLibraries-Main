@@ -1,0 +1,18 @@
+ID
+    QProcessSignal
+AUTHOR
+    Nicolas Fella <nicolas.fella@gmx.de>
+DATE
+    2023-10-15
+TITLE
+    Port away from deprecated QProcess signal
+DESCRIPTION
+    Changes src/signond/pluginproxy.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    cc7f54a0a8733ef1b8d3de97b188d69eb24769ebe4cfdca8314c702f7f9d95acf17c267e8311475e843bcc1a9cf4ed60ea6196cd6853d5d651f53581dba5cdb6
+ORDER
+    60
+STRIPLEVEL
+    1

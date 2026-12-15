@@ -1,0 +1,18 @@
+ID
+    QMapUnite
+AUTHOR
+    Nicolas Fella <nicolas.fella@gmx.de>
+DATE
+    2022-08-01
+TITLE
+    Port away from deprecated QMap::unite
+DESCRIPTION
+    Changes src/signond/signonidentity.cpp, src/signond/signonsessioncoretools.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e5282891209715c903417769dcff3e4d73d22c9c6019365d8d3e5f77f93331aa1a342d240e26e21898f7ba59cb211a0dec6dd45f5fa801886daa30cb3c4d4848
+ORDER
+    40
+STRIPLEVEL
+    1

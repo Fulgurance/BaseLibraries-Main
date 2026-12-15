@@ -1,0 +1,18 @@
+ID
+    QtContainerToSet
+AUTHOR
+    Nicolas Fella <nicolas.fella@gmx.de>
+DATE
+    2022-07-05
+TITLE
+    Port away from QtContainer::toSet
+DESCRIPTION
+    Changes src/signond/signonsessioncore.cpp, tests/signond-tests/databasetest.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f6d6b1e694d2a022915cb1eb944b4f1f6bbb81a3555e460c16c9e406dbd33e16ffe6d0640edb5e0d0f8139762b256443d8f12a98481a63ed74df50d2e8a96fc8
+ORDER
+    100
+STRIPLEVEL
+    1

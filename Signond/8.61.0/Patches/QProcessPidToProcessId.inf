@@ -1,0 +1,18 @@
+ID
+    QProcessPidToProcessId
+AUTHOR
+    Nicolas Fella <nicolas.fella@gmx.de>
+DATE
+    2022-07-05
+TITLE
+    Port from QProcess::pid to ::processId
+DESCRIPTION
+    Changes src/signond/pluginproxy.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3512cecd02c40e214390ade363415ed7a7980391192a2666f054053568c115a138efdef3507cf80bd6ec500e6602a1d58b143168f741aeeafb105b995931f212
+ORDER
+    50
+STRIPLEVEL
+    1

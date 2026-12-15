@@ -1,0 +1,18 @@
+ID
+    Libxml2Compatibility
+AUTHOR
+    David Anes <david.anes@suse.com>
+DATE
+    2023-05-04
+TITLE
+    Remove the access to entities 'checked' private symbol for libxml2 2.11.0
+DESCRIPTION
+    Changes src/raptor_libxml.c.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    2e00218a4c6ce3e214e5b1ea378310497cc95983a6fac8301534a59e722af5d2f3fd8ffc24ab0918ed8fc430b7127626aeaf844df8a9b3aefd3f40c1c1909e50
+ORDER
+    10
+STRIPLEVEL
+    1

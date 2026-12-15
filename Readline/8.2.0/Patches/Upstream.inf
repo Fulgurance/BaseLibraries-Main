@@ -1,0 +1,16 @@
+ID
+    Upstream
+DATE
+    2021-10-12
+TITLE
+    Upstream
+DESCRIPTION
+    Changes nls.c, patchlevel.
+UPSTREAMSTATUS
+    Accepted
+CHECKSUM
+    92f2e4eada24c7c8ee6da131e493e3e2d70fd59b386f0ede43c6a8eeacac8323a2abe2a90ef0ad2954974af85159d813b84529e03014cbdd3aa2e4df553508ae
+ORDER
+    10
+STRIPLEVEL
+    1

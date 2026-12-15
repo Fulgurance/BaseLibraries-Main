@@ -1,0 +1,14 @@
+ID
+    Musl-Macros
+TITLE
+    Musl Macros
+DESCRIPTION
+    Changes lib/libeu.h, src/arlib.h, src/elfcompress.c and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    792be4a38b55d20a320605ab340357ad55dc295ab241af86cd3edf4ec84b0122e91ebcf78d8d6a0f926104b5eb22306be1356b0892f71ee3ba27ae38e9130aab
+ORDER
+    10
+STRIPLEVEL
+    1

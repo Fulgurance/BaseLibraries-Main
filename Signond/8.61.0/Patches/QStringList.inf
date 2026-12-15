@@ -1,0 +1,18 @@
+ID
+    QStringList
+AUTHOR
+    Nicolas Fella <nicolas.fella@gmx.de>
+DATE
+    2022-07-05
+TITLE
+    Don't forward-declare QStringList
+DESCRIPTION
+    Changes lib/plugins/SignOn/authpluginif.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    8d7e96e6d6932bdf79ea06257065ad78ad62fdea00d920a83477667355e7e337f9bb2e69e7a224891da43db7a29a00b778aecb6b73a30188463e3dcdf61b67de
+ORDER
+    70
+STRIPLEVEL
+    1

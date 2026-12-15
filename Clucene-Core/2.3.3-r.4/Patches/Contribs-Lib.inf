@@ -1,0 +1,16 @@
+ID
+    Contribs-Lib
+DATE
+    2013-10-17
+TITLE
+    Fixed building and installing of contribs-lib if specified by config.
+DESCRIPTION
+    Fixed building and installing of contribs-lib if specified by config.
+UPSTREAMSTATUS
+    Pending
+CHECKSUM
+    313a1df3fe7bc12a35f0903d73c30b8554db242663f55bab9786027e5b76a535513e3acb15946de395c12569f108f8fa790c5574e2089faef61b6c14e3ffdebe
+ORDER
+    10
+STRIPLEVEL
+    1

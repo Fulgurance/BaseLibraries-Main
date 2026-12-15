@@ -1,0 +1,18 @@
+ID
+    QtMajorVersion
+AUTHOR
+    Nicolas Fella <nicolas.fella@gmx.de>
+DATE
+    2023-04-07
+TITLE
+    Adjust buildsystem to include correct Qt Major version number
+DESCRIPTION
+    Changes common-project-config.pri, lib/SignOn/SignOnQt5Config.cmake.in, lib/SignOn/SignOnQt6Config.cmake.in and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    06e68df7689d7ce98672e5166e033633934a68eb126f93f0c0b3f7b58cd198a8afafe5a67719f1f0c26be1115b65db045c9338dc2b36890aad46ea9d66a5e883
+ORDER
+    110
+STRIPLEVEL
+    1

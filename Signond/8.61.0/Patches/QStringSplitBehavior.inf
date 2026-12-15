@@ -1,0 +1,18 @@
+ID
+    QStringSplitBehavior
+AUTHOR
+    Nicolas Fella <nicolas.fella@gmx.de>
+DATE
+    2022-07-05
+TITLE
+    Port away from deprecated QString::SplitBehavior
+DESCRIPTION
+    Changes src/signond/signonidentityinfo.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    83bbe883375322b07227e8ecd0a46dfc8904504663a36f7e95ad15bae41cdf653cebd5c71cfcc8bc75ada6ea6cc6643a9ca38628f5e50b05fd07f97c3c675e92
+ORDER
+    80
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    Gcc
+AUTHOR
+    Stephan Bergmann <sbergman@redhat.com>
+DATE
+    2019-06-11
+TITLE
+    missing include
+DESCRIPTION
+    Changes src/lib/MSPUBMetaData.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    f38730c9e552dd1b0264b789e5138c7c09feb717934bc0d80bf65797343422d64f9d0173edae47af15d89a1bd352636ed56de74b7f3d5bfa69030cc1e994db00
+ORDER
+    10
+STRIPLEVEL
+    1

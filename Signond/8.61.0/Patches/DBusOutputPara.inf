@@ -1,0 +1,18 @@
+ID
+    DBusOutputPara
+AUTHOR
+    Nicolas Fella <nicolas.fella@gmx.de>
+DATE
+    2022-08-06
+TITLE
+    Use return instead of reference for DBus output parameter
+DESCRIPTION
+    Changes src/signond/signondaemonadaptor.cpp, src/signond/signondaemonadaptor.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    e4d73e0e3aef78b1218f924a58b97c4ff01fb78eca7bb50b859c46c277ae06313e85af7b8fcdce147d4310899db74027d7bdb7162727cb78c80e22173f1df226
+ORDER
+    10
+STRIPLEVEL
+    1
