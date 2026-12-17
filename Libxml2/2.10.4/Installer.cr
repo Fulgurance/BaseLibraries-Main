@@ -7,7 +7,7 @@ class Target < ISM::Software
                                     --sysconfdir=/etc                                   \
                                     --disable-static                                    \
                                     --with-history                                      \
-                                    --with-python=/usr/bin/python3                      \
+                                    --with-python=\"${PYTHON}\"                      \
                                     #{option("Icu") ? "--with-icu" : "--without-icu"}   \
                                     --docdir=/usr/share/doc/#{versionName}",
                         path:       buildDirectoryPath)

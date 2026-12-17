@@ -5,7 +5,7 @@ class Target < ISM::Software
 
         runFile(file:       "bootstrap.sh",
                 arguments:  "--prefix=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr \
-                            --with-python=python3",
+                            --with-python=\"${PYTHON}\"",
                 path:       buildDirectoryPath)
     end
 

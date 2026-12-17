@@ -5,7 +5,7 @@ class Target < ISM::Software
 
         configureSource(arguments:  "--prefix=/usr                  \
                                     --disable-static                \
-                                    --with-python=/usr/bin/python3  \
+                                    --with-python --with-python-sys-prefix  \
                                     --docdir=/usr/share/doc/#{versionName}",
                         path:       buildDirectoryPath)
     end

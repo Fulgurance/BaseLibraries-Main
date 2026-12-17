@@ -10,7 +10,7 @@ class Target < ISM::Software
 
         runQmakeCommand(arguments:  "..",
                         path:       buildDirectoryPath,
-                        environment:    {"PATH" => "/usr/bin/qt#{softwareMajorVersion("@QtLibraries-Main:Qtbase")}:$PATH"})
+                        environment:    {"PATH" => "${QT_BINDIR}:$PATH"})
     end
     
     def build

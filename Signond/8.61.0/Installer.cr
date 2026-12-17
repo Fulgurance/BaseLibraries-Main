@@ -12,7 +12,7 @@ class Target < ISM::Software
                                     LIBDIR=/usr/lib \
                                     ..",
                         path:       buildDirectoryPath,
-                        environment:    {"PATH" => "/usr/bin/qt#{softwareMajorVersion("@QtLibraries-Main:Qtbase")}:$PATH"})
+                        environment:    {"PATH" => "${QT_BINDIR}:$PATH"})
     end
     
     def build

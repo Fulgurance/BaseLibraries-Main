@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://libclc.llvm.org/
 DEPENDENCIES
+        @ProgrammingLanguages-Main:Llvm>=16.0.5
         @BaseLibraries-Main:Spirv-Llvm-Translator>=18.1.3
 KERNELDEPENDENCIES
 OPTIONS
