@@ -11,8 +11,7 @@ class Target < ISM::Software
         runQmakeCommand(arguments:  "PREFIX=/usr    \
                                     LIBDIR=/usr/lib \
                                     ..",
-                        path:       buildDirectoryPath,
-                        environment:    {"PATH" => "${QT_BINDIR}:$PATH"})
+                        path:       buildDirectoryPath)
     end
     
     def build

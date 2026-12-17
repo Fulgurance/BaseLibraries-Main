@@ -9,8 +9,7 @@ class Target < ISM::Software
         super
 
         runQmakeCommand(arguments:  "..",
-                        path:       buildDirectoryPath,
-                        environment:    {"PATH" => "${QT_BINDIR}:$PATH"})
+                        path:       buildDirectoryPath)
     end
     
     def build

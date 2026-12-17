@@ -12,15 +12,13 @@ class Target < ISM::Software
                                     --prefix=/usr           \
                                     --buildtype=release     \
                                     ..",
-                        path:       buildDirectoryPath,
-                        environment:    {   "PATH" => "${LLVM_DIR}/bin:$PATH"})
+                        path:       buildDirectoryPath)
     end
 
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath,
-                        environment:    {   "PATH" => "${LLVM_DIR}/bin:$PATH"})
+        runNinjaCommand(path: buildDirectoryPath)
     end
 
     def prepareInstallation
@@ -28,8 +26,7 @@ class Target < ISM::Software
 
         runNinjaCommand(arguments:      "install",
                         path:           buildDirectoryPath,
-                        environment:    {   "DESTDIR" => "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}",
-                                            "PATH" => "${LLVM_DIR}/bin:$PATH"})
+                        environment:    {   "DESTDIR" => "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}"})
     end
 
 end
