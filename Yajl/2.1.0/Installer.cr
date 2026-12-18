@@ -10,7 +10,7 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "-p #{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr",
+        configureSource(arguments:  "-p #{builtSoftwareDirectoryPath}#{rootPath}usr",
                         path:       buildDirectoryPath)
     end
 

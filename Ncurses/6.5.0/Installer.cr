@@ -22,7 +22,7 @@ class Target < ISM::Software
 
         if option("Pass1")
             configureSource(arguments:  "--prefix=/usr                                                  \
-                                        --host=#{Ism.settings.chrootSystemTarget}                             \
+                                        --host=#{chrootSystemTarget}                             \
                                         --build=$(./../config.guess)                                    \
                                         --mandir=/usr/share/man                                         \
                                         --with-manpage-format=normal                                    \
@@ -59,48 +59,48 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
         if option("Pass1")
-            fileAppendData( "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/libncurses.so",
+            fileAppendData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libncurses.so",
                             "INPUT(-lncursesw)")
         else
-            fileAppendData( "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/libncurses.so",
+            fileAppendData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libncurses.so",
                             "INPUT(-lncursesw)")
 
-            fileAppendData( "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/libform.so",
+            fileAppendData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libform.so",
                             "INPUT(-lformw)")
 
-            fileAppendData( "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/libpanel.so",
+            fileAppendData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libpanel.so",
                             "INPUT(-lpanelw)")
 
-            fileAppendData( "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/libmenu.so",
+            fileAppendData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libmenu.so",
                             "INPUT(-lmenuw)")
 
-            fileAppendData( "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/libcursesw.so",
+            fileAppendData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libcursesw.so",
                             "INPUT(-lncursesw)")
         end
 
         if !option("Pass1")
             makeLink(   target: "ncursesw.pc",
-                        path:   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/pkgconfig/ncurses.pc",
+                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/pkgconfig/ncurses.pc",
                         type:   :symbolicLinkByOverwrite)
 
             makeLink(   target: "formw.pc",
-                        path:   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/pkgconfig/form.pc",
+                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/pkgconfig/form.pc",
                         type:   :symbolicLinkByOverwrite)
 
             makeLink(   target: "panelw.pc",
-                        path:   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/pkgconfig/panel.pc",
+                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/pkgconfig/panel.pc",
                         type:   :symbolicLinkByOverwrite)
 
             makeLink(   target: "menuw.pc",
-                        path:   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/pkgconfig/menu.pc",
+                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/pkgconfig/menu.pc",
                         type:   :symbolicLinkByOverwrite)
 
             makeLink(   target: "libncurses.so",
-                        path:   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/libcurses.so",
+                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libcurses.so",
                         type:   :symbolicLinkByOverwrite)
         end
     end

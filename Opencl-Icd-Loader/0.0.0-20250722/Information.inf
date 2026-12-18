@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KhronosGroup/OpenCL-ICD-Loader
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @BaseLibraries-Main:Opencl-Headers>=0.0.0-20241024
 KERNELDEPENDENCIES
 OPTIONS

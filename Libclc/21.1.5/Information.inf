@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://libclc.llvm.org/
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @ProgrammingLanguages-Main:Llvm>=16.0.5
         @BaseLibraries-Main:Spirv-Llvm-Translator>=18.1.3
 KERNELDEPENDENCIES

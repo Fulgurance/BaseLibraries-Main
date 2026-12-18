@@ -17,7 +17,7 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "prefix=#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}usr lib=lib install",
+        makeSource( arguments:  "prefix=#{builtSoftwareDirectoryPath}/#{rootPath}usr lib=lib install",
                     path:       buildDirectoryPath)
     end
 

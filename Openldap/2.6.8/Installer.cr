@@ -46,36 +46,36 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath} depend",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} depend",
                     path:       buildDirectoryPath)
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath}",
                     path:       buildDirectoryPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} install",
                     path:       buildDirectoryPath)
 
         if option("Server")
-            makeDirectory("#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}/var/lib/openldap")
-            makeDirectory("#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}/etc/openldap/slapd.d")
+            makeDirectory("#{builtSoftwareDirectoryPath}/#{rootPath}/var/lib/openldap")
+            makeDirectory("#{builtSoftwareDirectoryPath}/#{rootPath}/etc/openldap/slapd.d")
 
-            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}/etc/openldap/slapd.conf",
+            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}/#{rootPath}/etc/openldap/slapd.conf",
                             text:       ".la",
                             newText:    ".so")
 
-            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}/etc/openldap/slapd.ldif",
+            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}/#{rootPath}/etc/openldap/slapd.ldif",
                             text:       ".la",
                             newText:    ".so")
 
-            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}/etc/openldap/slapd.conf.default}",
+            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}/#{rootPath}/etc/openldap/slapd.conf.default}",
                             text:       ".la",
                             newText:    ".so")
 
-            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}/etc/openldap/slapd.ldif.default}",
+            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}/#{rootPath}/etc/openldap/slapd.ldif.default}",
                             text:       ".la",
                             newText:    ".so")
         end

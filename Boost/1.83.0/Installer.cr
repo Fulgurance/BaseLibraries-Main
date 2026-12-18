@@ -4,7 +4,7 @@ class Target < ISM::Software
         super
 
         runFile(file:       "bootstrap.sh",
-                arguments:  "--prefix=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr \
+                arguments:  "--prefix=#{builtSoftwareDirectoryPath}#{rootPath}usr \
                             --with-python=\"${PYTHON}\"",
                 path:       buildDirectoryPath)
     end
@@ -13,7 +13,7 @@ class Target < ISM::Software
         super
 
         runFile(file:       "b2",
-                arguments:  "stage #{Ism.settings.makeOptions} threading=multi link=shared",
+                arguments:  "stage #{makeOptions} threading=multi link=shared",
                 path:       buildDirectoryPath)
     end
 

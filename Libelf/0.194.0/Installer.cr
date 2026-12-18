@@ -18,15 +18,15 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "-C libelf DESTDIR=#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "-C libelf DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} install",
                     path:       buildDirectoryPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/pkgconfig")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/pkgconfig")
 
         copyFile(   "#{buildDirectoryPath}config/libelf.pc",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/pkgconfig/libelf.pc")
+                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/pkgconfig/libelf.pc")
 
-        deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/lib/libelf.a")
+        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libelf.a")
     end
 
 end
