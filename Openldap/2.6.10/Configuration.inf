@@ -2,6 +2,15 @@ FILES
     path: /etc/openldap/ldap.conf
     description: LDAP client
     format: directive
+    separator: space
+    comments:
+        #
+    caseSensitive: false
+    flags: true
+    includes:
+        keyword: include
+        keyword: confdir
+        keyword: sourcedir
     entries:
         keyword: BASE
         description: Default search base
