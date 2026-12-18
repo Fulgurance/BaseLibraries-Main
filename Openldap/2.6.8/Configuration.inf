@@ -1,0 +1,22 @@
+FILES
+    path: /etc/openldap/ldap.conf
+    description: LDAP client
+    format: directive
+    entries:
+        keyword: BASE
+        description: Default search base
+        type: string
+
+        keyword: URI
+        description: LDAP server addresses
+        type: string
+
+        keyword: SIZELIMIT
+        description: Maximum number of search results
+        type: integer
+        minimum: 0
+
+        keyword: TIMELIMIT
+        description: Maximum search time in seconds
+        type: integer
+        minimum: 0
