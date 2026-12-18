@@ -63,22 +63,22 @@ class Target < ISM::Software
                     path:       buildDirectoryPath)
 
         if option("Pass1")
-            fileAppendData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libncurses.so",
+            fileWriteData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libncurses.so",
                             "INPUT(-lncursesw)")
         else
-            fileAppendData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libncurses.so",
+            fileWriteData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libncurses.so",
                             "INPUT(-lncursesw)")
 
-            fileAppendData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libform.so",
+            fileWriteData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libform.so",
                             "INPUT(-lformw)")
 
-            fileAppendData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libpanel.so",
+            fileWriteData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libpanel.so",
                             "INPUT(-lpanelw)")
 
-            fileAppendData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libmenu.so",
+            fileWriteData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libmenu.so",
                             "INPUT(-lmenuw)")
 
-            fileAppendData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libcursesw.so",
+            fileWriteData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libcursesw.so",
                             "INPUT(-lncursesw)")
         end
 

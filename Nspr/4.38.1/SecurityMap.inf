@@ -90,3 +90,13 @@ DESCRIPTORS
     acl:
     selinux:
         label: policy
+
+    target:       /usr/bin/prerr.properties
+    type:         file
+    user:         root
+    group:        root
+    mode:         0644
+    capabilities:
+    acl:
+    selinux:
+        label: policy
