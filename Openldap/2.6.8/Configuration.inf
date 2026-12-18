@@ -20,3 +20,115 @@ FILES
         description: Maximum search time in seconds
         type: integer
         minimum: 0
+
+        keyword: NETWORK_TIMEOUT
+        description: Connection timeout in seconds
+        type: integer
+        minimum: 0
+
+        keyword: TIMEOUT
+        description: Operation timeout in seconds
+        type: integer
+        minimum: 0
+
+        keyword: VERSION
+        description: LDAP protocol version
+        type: enumeration
+        values:
+            2
+            3
+
+        keyword: DEREF
+        description: Alias dereferencing behaviour
+        type: enumeration
+        values:
+            never
+            searching
+            finding
+            always
+
+        keyword: REFERRALS
+        description: Follow server referrals
+        type: enumeration
+        values:
+            on
+            off
+            true
+            false
+            yes
+            no
+
+        keyword: TLS_CACERT
+        description: Trusted CA certificate file
+        type: path
+
+        keyword: TLS_CACERTDIR
+        description: Trusted CA certificate directory
+        type: directory
+
+        keyword: TLS_REQCERT
+        description: Server certificate verification
+        type: enumeration
+        values:
+            never
+            allow
+            try
+            demand
+            hard
+
+        keyword: TLS_REQSAN
+        description: Verify subject alternative names
+        type: enumeration
+        values:
+            never
+            allow
+            try
+            demand
+            hard
+
+        keyword: TLS_CRLCHECK
+        description: Certificate revocation checks
+        type: enumeration
+        values:
+            none
+            peer
+            all
+
+        keyword: TLS_CRLFILE
+        description: Certificate revocation list
+        type: path
+
+        keyword: SASL_MECH
+        description: SASL authentication mechanism
+        type: string
+
+        keyword: SASL_REALM
+        description: Default SASL realm
+        type: string
+
+        keyword: KEEPALIVE_IDLE
+        description: Keepalive idle
+        type: integer
+        minimum: 0
+
+        keyword: KEEPALIVE_INTERVAL
+        description: Keepalive interval
+        type: integer
+        minimum: 0
+
+        keyword: KEEPALIVE_PROBES
+        description: Keepalive probes
+        type: integer
+        minimum: 0
+
+        keyword: TLS_PROTOCOL_MIN
+        description: Tls protocol min
+        type: string
+
+        keyword: TLS_CIPHER_SUITE
+        description: Tls cipher suite
+        type: string
+
+        keyword: SASL_SECPROPS
+        description: Sasl secprops
+        type: string
