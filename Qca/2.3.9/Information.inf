@@ -15,14 +15,8 @@ DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
         @QtLibraries-Main:Qt5compat>=6.0.0 ~ <7.0.0
         @Utilities-Main:Which>=2.21.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Qt5
     description: Enable qt5 support
     dependencies:
         @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

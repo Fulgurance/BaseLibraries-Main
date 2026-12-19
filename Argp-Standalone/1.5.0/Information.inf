@@ -12,8 +12,3 @@ WEBSITE
     https://github.com/ericonr/argp-standalone
 DEPENDENCIES
         @ProgrammingTools-Main:Meson>=1.6.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

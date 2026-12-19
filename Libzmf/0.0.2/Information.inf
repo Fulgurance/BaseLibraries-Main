@@ -15,8 +15,3 @@ DEPENDENCIES
         @GraphicsLibraries-Main:Libpng>=1.6.40
         @BaseLibraries-Main:Icu>=73.2.0
         @BaseLibraries-Main:Librevenge>=0.0.5
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

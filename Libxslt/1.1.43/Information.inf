@@ -13,20 +13,13 @@ WEBSITE
 DEPENDENCIES
         @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
         @BaseLibraries-Main:Libxml2>=2.10.4
-KERNELDEPENDENCIES
 OPTIONS
     name: Docbook-Xml
     description: Enable docbook-xml support
     dependencies:
         @Xml-Main:Docbook-Xml>=4.5.0
-    kernelDependencies:
 
     name: Docbook-Xsl-Nons
     description: Enable docbook-xsl-nons support
     dependencies:
         @Xml-Main:Docbook-Xsl-Nons>=1.79.2
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

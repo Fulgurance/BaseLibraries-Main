@@ -12,14 +12,8 @@ WEBSITE
     https://clucene.sourceforge.net/
 DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
-KERNELDEPENDENCIES
 OPTIONS
     name: Boost
     description: Enable boost support
     dependencies:
         @BaseLibraries-Main:Boost>=1.83.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

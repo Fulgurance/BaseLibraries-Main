@@ -13,9 +13,5 @@ WEBSITE
 DEPENDENCIES
         @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
         @BaseLibraries-Main:Glib>=2.76.4
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
 ALLOWCODEPENDENCIES
     @BaseLibraries-Main:Glib

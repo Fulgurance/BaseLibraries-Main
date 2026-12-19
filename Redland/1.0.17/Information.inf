@@ -12,38 +12,28 @@ WEBSITE
     https://librdf.org/
 DEPENDENCIES
         @BaseLibraries-Main:Rasqal>=0.9.33
-KERNELDEPENDENCIES
 OPTIONS
     name: BerkeleyDb
     description: Enable berkeleydb support
     dependencies:
         @DatabaseLibraries-Main:BerkeleyDb>=5.3.28
-    kernelDependencies:
 
     name: Libiodbc
     description: Enable libiodbc support
     dependencies:
         @DatabaseLibraries-Main:Libiodbc>=3.52.15
-    kernelDependencies:
 
     name: Sqlite
     description: Enable sqlite support
     dependencies:
         @DatabaseLibraries-Main:Sqlite>=3.42.0
-    kernelDependencies:
 
     name: Mariadb
     description: Enable mariadb support
     dependencies:
         @DatabaseLibraries-Main:Mariadb>=10.11.4
-    kernelDependencies:
 
     name: Postgresql
     description: Enable postgresql support
     dependencies:
         @DatabaseLibraries-Main:Postgresql>=15.4.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

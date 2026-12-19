@@ -7,7 +7,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    A cross-platform library to access USB devices 
+    A cross-platform library to access USB devices
 WEBSITE
     https://github.com/libusb/
 DEPENDENCIES
@@ -18,7 +18,3 @@ KERNELDEPENDENCIES
     CONFIG_USB_XHCI_HCD
     CONFIG_USB_EHCI_HCD
     CONFIG_USB_OHCI_HCD
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

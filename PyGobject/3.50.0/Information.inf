@@ -12,7 +12,6 @@ WEBSITE
     https://pypi.org/project/PyGObject/
 DEPENDENCIES
         @BaseLibraries-Main:Glib>=2.82.2(Gobject-Introspection)
-KERNELDEPENDENCIES
 OPTIONS
     name: Python-3.12
     description: Enable python-3.12 support
@@ -20,7 +19,6 @@ OPTIONS
         @ProgrammingLanguages-Main:Python>=3.12.0 ~ <3.13.0
         @ProgrammingTools-Main:Pip>=24.2.0(Python-3.12)
         @BaseLibraries-Main:Pycairo>=1.24.0(Python-3.12)
-    kernelDependencies:
 
     name: Python-3.13
     description: Enable python-3.13 support
@@ -28,9 +26,6 @@ OPTIONS
         @ProgrammingLanguages-Main:Python>=3.13.0 ~ <3.14.0
         @ProgrammingTools-Main:Pip>=24.2.0(Python-3.13)
         @BaseLibraries-Main:Pycairo>=1.24.0(Python-3.13)
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
 OPTIONGROUPS
     name: Python
     default: Python-3.13
@@ -39,5 +34,3 @@ OPTIONGROUPS
     options:
         Python-3.12
         Python-3.13
-
-ALLOWCODEPENDENCIES

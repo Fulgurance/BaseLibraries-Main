@@ -13,14 +13,8 @@ WEBSITE
 DEPENDENCIES
         @NetworkingLibraries-Main:Curl>=8.2.1
         @BaseLibraries-Main:Libxslt>=1.1.38
-KERNELDEPENDENCIES
 OPTIONS
     name: Icu
     description: Enable icu support
     dependencies:
         @NetworkingLibraries-Main:Icu>=73.2.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

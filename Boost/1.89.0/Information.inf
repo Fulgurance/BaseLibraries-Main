@@ -14,8 +14,3 @@ DEPENDENCIES
         @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
         @Utilities-Main:Which>=2.21.0
         @ProgrammingTools-Main:Gcc>=14.2.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

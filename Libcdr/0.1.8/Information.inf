@@ -12,8 +12,3 @@ WEBSITE
     https://wiki.documentfoundation.org/DLP/Libraries/libcdr
 DEPENDENCIES
         @BaseLibraries-Main:Librevenge>=0.0.5
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

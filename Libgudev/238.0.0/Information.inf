@@ -13,14 +13,8 @@ WEBSITE
 DEPENDENCIES
         @BaseLibraries-Main:Glib>=2.76.4
         @FileSystems-Main:Eudev>=3.2.14
-KERNELDEPENDENCIES
 OPTIONS
     name: Gobject-Introspection
     description: Enable gobject-introspection support
     dependencies:
         @BaseLibraries-Main:Gobject-Introspection>=1.76.1
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

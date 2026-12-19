@@ -12,15 +12,9 @@ WEBSITE
     https://github.com/PCRE2Project/pcre2
 DEPENDENCIES
         @SystemBase-Main:SystemBase>=0.2.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Bzip2
     description: Enable bzip2 support
     active: true
     dependencies:
         @Archivers-Main:Bzip2>=1.0.8
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

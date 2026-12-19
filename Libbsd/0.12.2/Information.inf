@@ -12,8 +12,3 @@ WEBSITE
     https://gitlab.freedesktop.org/libbsd/libbsd
 DEPENDENCIES
         @SecurityLibraries-Main:Libmd>=1.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

@@ -16,14 +16,8 @@ DEPENDENCIES
     @BaseLibraries-Main:Libxmlb>=0.3.24
     @Utilities-Main:Snowball>=3.0.1
     @Xml-Main:Itstool>=2.0.7
-KERNELDEPENDENCIES
 OPTIONS
     name: Gobject-Introspection
     description: Enable gobject-introspection
     dependencies:
         @BaseLibraries-Main:Gobject-Introspection>=1.76.1
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
