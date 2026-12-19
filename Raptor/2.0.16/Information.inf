@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://github.com/dajobe/raptor
 DEPENDENCIES
-        @NetworkingLibraries-Main:Curl>=8.2.1
-        @BaseLibraries-Main:Libxslt>=1.1.38
+    @NetworkingLibraries-Main:Curl>=8.2.1
+    @BaseLibraries-Main:Libxslt>=1.1.38
 OPTIONS
     name: Icu
     description: Enable icu support

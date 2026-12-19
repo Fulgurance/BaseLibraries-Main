@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://pypi.org/project/PyQt6/
 DEPENDENCIES
-        @QtLibraries-Main:Qtbase>=6.7.0
+    @QtLibraries-Main:Qtbase>=6.7.0
 OPTIONS
     name: Python-3.12
     description: Enable python-3.12 support

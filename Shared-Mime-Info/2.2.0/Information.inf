@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://www.freedesktop.org/wiki/Software/shared-mime-info/
 DEPENDENCIES
-        @BaseLibraries-Main:Glib>=2.76.4
-        @BaseLibraries-Main:Libxml2>=2.10.4
+    @BaseLibraries-Main:Glib>=2.76.4
+    @BaseLibraries-Main:Libxml2>=2.10.4
 OPTIONS
     name: Xmlto
     description: Enable xmlto support

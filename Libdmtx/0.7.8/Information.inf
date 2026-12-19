@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://github.com/dmtx/libdmtx
 DEPENDENCIES
-        @ProgrammingTools-Main:Autoconf>=2.72.0
-        @BaseLibraries-Main:Libtool>=2.5.3
+    @ProgrammingTools-Main:Autoconf>=2.72.0
+    @BaseLibraries-Main:Libtool>=2.5.3

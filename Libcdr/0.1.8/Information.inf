@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://wiki.documentfoundation.org/DLP/Libraries/libcdr
 DEPENDENCIES
-        @BaseLibraries-Main:Librevenge>=0.0.5
+    @BaseLibraries-Main:Librevenge>=0.0.5

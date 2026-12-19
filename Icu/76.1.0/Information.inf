@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://github.com/unicode-org/icu
 DEPENDENCIES
-        @Components-Main:C-Library>=0.2.0
-        @ProgrammingTools-Main:Gcc>=14.2.0
+    @Components-Main:C-Library>=0.2.0
+    @ProgrammingTools-Main:Gcc>=14.2.0

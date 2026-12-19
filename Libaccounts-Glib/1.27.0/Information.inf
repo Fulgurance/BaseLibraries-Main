@@ -11,9 +11,9 @@ DESCRIPTION
 WEBSITE
     https://gitlab.com/accounts-sso/libaccounts-glib
 DEPENDENCIES
-        @ProgrammingLanguages-Main:Llvm>=16.0.5
-        @ProgrammingLanguages-Main:Python>=3.12.0 ~ <3.13.0
-        @ProgrammingLanguages-Main:Vala>=0.56.17
-        @BaseLibraries-Main:Glib>=2.76.4(Gobject-Introspection)
-        @BaseLibraries-Main:PyGobject>=3.50.0(Python-3.12)
-        @ProgrammingTools-Main:Setuptools>=0.0.0(Python-3.12)
+    @ProgrammingLanguages-Main:Llvm>=16.0.5
+    @ProgrammingLanguages-Main:Python>=3.12.0 ~ <3.13.0
+    @ProgrammingLanguages-Main:Vala>=0.56.17
+    @BaseLibraries-Main:Glib>=2.76.4(Gobject-Introspection)
+    @BaseLibraries-Main:PyGobject>=3.50.0(Python-3.12)
+    @ProgrammingTools-Main:Setuptools>=0.0.0(Python-3.12)

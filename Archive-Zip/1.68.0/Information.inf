@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://metacpan.org/pod/Archive::Zip
 DEPENDENCIES
-        @ProgrammingLanguages-Main:Perl>=5.40.0
-        @SystemBase-Main:SystemBase>=0.2.0
+    @ProgrammingLanguages-Main:Perl>=5.40.0
+    @SystemBase-Main:SystemBase>=0.2.0

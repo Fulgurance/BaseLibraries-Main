@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://github.com/PCRE2Project/pcre2
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
+    @SystemBase-Main:SystemBase>=0.2.0

@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://firefox-source-docs.mozilla.org/nspr/index.html
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
+    @SystemBase-Main:SystemBase>=0.2.0

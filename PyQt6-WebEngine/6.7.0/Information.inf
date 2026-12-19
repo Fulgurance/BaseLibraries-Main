@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://pypi.org/project/PyQt6-WebEngine/
 DEPENDENCIES
-        @QtLibraries-Main:Qtwebengine>=6.7.0
-        @QtLibraries-Main:Qtwebchannel>=6.7.0
+    @QtLibraries-Main:Qtwebengine>=6.7.0
+    @QtLibraries-Main:Qtwebchannel>=6.7.0
 OPTIONS
     name: Python-3.12
     description: Enable python-3.12 support

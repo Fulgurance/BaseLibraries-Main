@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://gitlab.com/accounts-sso/libaccounts-qt
 DEPENDENCIES
-        @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
-        @BaseLibraries-Main:Libaccounts-Glib>=1.27.0
+    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
+    @BaseLibraries-Main:Libaccounts-Glib>=1.27.0

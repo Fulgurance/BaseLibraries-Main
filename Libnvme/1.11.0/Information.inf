@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://github.com/linux-nvme/libnvme
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
-        @Utilities-Main:Dbus>=1.14.8
+    @SystemBase-Main:SystemBase>=0.2.0
+    @Utilities-Main:Dbus>=1.14.8
 OPTIONS
     name: Json-C
     description: Enable json-c support

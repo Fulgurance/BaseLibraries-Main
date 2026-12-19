@@ -11,9 +11,9 @@ DESCRIPTION
 WEBSITE
     https://invisible-island.net/ncurses/announce.html
 DEPENDENCIES
-        @ProgrammingTools-Main:Binutils>=2.43.0
-        @ProgrammingTools-Main:Gcc>=14.2.0
-        @Components-Main:C-Library>=0.2.0
+    @ProgrammingTools-Main:Binutils>=2.43.0
+    @ProgrammingTools-Main:Gcc>=14.2.0
+    @Components-Main:C-Library>=0.2.0
 OPTIONS
     name: 32Bits
     description: Enable 32 bits support

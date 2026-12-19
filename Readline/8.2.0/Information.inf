@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://tiswww.case.edu/php/chet/readline/rltop.html
 DEPENDENCIES
-        @BaseLibraries-Main:Ncurses>=6.5.0
+    @BaseLibraries-Main:Ncurses>=6.5.0
 OPTIONS
     name: 32Bits
     description: Enable 32 bits support

@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://github.com/KhronosGroup/SPIRV-Tools
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @BaseLibraries-Main:Spirv-Headers>=1.3.290
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @BaseLibraries-Main:Spirv-Headers>=1.3.290

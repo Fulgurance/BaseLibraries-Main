@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.gnome.org/GNOME/gobject-introspection
 DEPENDENCIES
-        @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
-        @BaseLibraries-Main:Glib>=2.76.4
+    @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
+    @BaseLibraries-Main:Glib>=2.76.4
 ALLOWCODEPENDENCIES
     @BaseLibraries-Main:Glib

@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://github.com/libatasmart/libatasmart
 DEPENDENCIES
-        @FileSystems-Main:Eudev>=3.2.10
+    @FileSystems-Main:Eudev>=3.2.10

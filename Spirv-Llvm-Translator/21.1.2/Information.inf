@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KhronosGroup/SPIRV-LLVM-Translator
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @BaseLibraries-Main:Libxml2>=2.10.4
-        @ProgrammingLanguages-Main:Llvm>=16.0.5
-        @BaseLibraries-Main:Spirv-Tools>=1.3.290
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @BaseLibraries-Main:Libxml2>=2.10.4
+    @ProgrammingLanguages-Main:Llvm>=16.0.5
+    @BaseLibraries-Main:Spirv-Tools>=1.3.290

@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/dbus/dbus-glib
 DEPENDENCIES
-        @Utilities-Main:Dbus>=1.12.20
-        @BaseLibraries-Main:Glib>=2.68.4
+    @Utilities-Main:Dbus>=1.12.20
+    @BaseLibraries-Main:Glib>=2.68.4

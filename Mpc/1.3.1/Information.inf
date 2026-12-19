@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     http://www.multiprecision.org/
 DEPENDENCIES
-        @BaseLibraries-Main:Gmp>=6.3.0
-        @BaseLibraries-Main:Mpfr>=4.2.0
+    @BaseLibraries-Main:Gmp>=6.3.0
+    @BaseLibraries-Main:Mpfr>=4.2.0

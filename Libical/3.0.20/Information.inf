@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/libical/libical
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Cmake>=3.27.2
 OPTIONS
     name: Gobject-Introspection
     description: Enable gobject-introspection support

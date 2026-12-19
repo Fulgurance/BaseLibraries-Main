@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://www.openldap.org/
 DEPENDENCIES
-        @Utilities-Main:Groff>=1.23.0
-        @SystemUsers-Main:Ldap>=0.1.0
+    @Utilities-Main:Groff>=1.23.0
+    @SystemUsers-Main:Ldap>=0.1.0
 OPTIONS
     name: Server
     description: Enable server support

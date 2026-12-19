@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/dajobe/rasqal/
 DEPENDENCIES
-        @BaseLibraries-Main:Raptor>=2.0.16
+    @BaseLibraries-Main:Raptor>=2.0.16
 OPTIONS
     name: Pcre
     description: Enable pcre support

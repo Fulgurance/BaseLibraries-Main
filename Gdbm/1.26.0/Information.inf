@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://www.gnu.org/software/gdbm/
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0(Pass2)
-        @BaseLibraries-Main:Readline>=8.2.0
+    @SystemBase-Main:SystemBase>=0.2.0(Pass2)
+    @BaseLibraries-Main:Readline>=8.2.0

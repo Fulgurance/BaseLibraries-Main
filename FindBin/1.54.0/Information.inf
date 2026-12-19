@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://metacpan.org/dist/FindBin
 DEPENDENCIES
-        @ProgrammingLanguages-Main:Perl>=5.40.0
+    @ProgrammingLanguages-Main:Perl>=5.40.0

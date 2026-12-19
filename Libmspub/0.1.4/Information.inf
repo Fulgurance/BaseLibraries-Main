@@ -11,6 +11,6 @@ DESCRIPTION
 WEBSITE
     https://wiki.documentfoundation.org/DLP/Libraries/libmspub
 DEPENDENCIES
-        @BaseLibraries-Main:Boost>=1.83.0
-        @BaseLibraries-Main:Icu>=73.2.0
-        @BaseLibraries-Main:Librevenge>=0.0.5
+    @BaseLibraries-Main:Boost>=1.83.0
+    @BaseLibraries-Main:Icu>=73.2.0
+    @BaseLibraries-Main:Librevenge>=0.0.5

@@ -11,12 +11,12 @@ DESCRIPTION
 WEBSITE
     https://github.com/storaged-project/libblockdev
 DEPENDENCIES
-        @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
-        @BaseLibraries-Main:Json-Glib>=1.10.0
-        @SecuritySoftwares-Main:Keyutils>=1.6.1
-        @BaseLibraries-Main:Libbytesize>=2.9.0
-        @BaseLibraries-Main:Libnvme>=1.5.0
-        @SecuritySoftwares-Main:Cryptsetup>=2.4.3
+    @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
+    @BaseLibraries-Main:Json-Glib>=1.10.0
+    @SecuritySoftwares-Main:Keyutils>=1.6.1
+    @BaseLibraries-Main:Libbytesize>=2.9.0
+    @BaseLibraries-Main:Libnvme>=1.5.0
+    @SecuritySoftwares-Main:Cryptsetup>=2.4.3
 OPTIONS
     name: Gobject-Introspection
     description: Enable gobject-introspection support

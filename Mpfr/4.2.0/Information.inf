@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://www.mpfr.org/
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0(Pass2)
-        @BaseLibraries-Main:Gmp>=6.3.0
+    @SystemBase-Main:SystemBase>=0.2.0(Pass2)
+    @BaseLibraries-Main:Gmp>=6.3.0

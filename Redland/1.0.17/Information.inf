@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://librdf.org/
 DEPENDENCIES
-        @BaseLibraries-Main:Rasqal>=0.9.33
+    @BaseLibraries-Main:Rasqal>=0.9.33
 OPTIONS
     name: BerkeleyDb
     description: Enable berkeleydb support

@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/libusb/
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
+    @SystemBase-Main:SystemBase>=0.2.0
 KERNELDEPENDENCIES
     CONFIG_USB_SUPPORT
     CONFIG_USB

@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://sourceforge.net/p/libwpd/librevenge/ci/master/tree/
 DEPENDENCIES
-        @BaseLibraries-Main:Cppunit>=1.15.1
+    @BaseLibraries-Main:Cppunit>=1.15.1

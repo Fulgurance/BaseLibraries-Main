@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://www.mpfr.org/
 DEPENDENCIES
-        @BaseLibraries-Main:Gmp>=6.3.0
+    @BaseLibraries-Main:Gmp>=6.3.0
