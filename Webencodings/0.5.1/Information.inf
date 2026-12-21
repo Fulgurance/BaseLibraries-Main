@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Webencodings
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Character encoding aliases for legacy web content
+    Maps web character encoding labels to the corresponding Python text codecs.
 WEBSITE
     https://pypi.org/project/webencodings/
 OPTIONS

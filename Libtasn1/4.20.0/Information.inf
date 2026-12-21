@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Libtasn1
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    ASN.1 library used by GnuTLS p11-kit and some other packages
+    Encodes and decodes ASN.1 data structures used by certificates and network protocols.
 WEBSITE
     https://www.gnu.org/software/libtasn1/
 DEPENDENCIES

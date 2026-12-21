@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     CJson
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Ultralightweight JSON parser in ANSI C
+    Parses and generates JSON documents through a compact interface for C applications.
 WEBSITE
     https://github.com/DaveGamble/cJSON
 DEPENDENCIES

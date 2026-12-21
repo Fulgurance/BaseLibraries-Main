@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Brotli
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Brotli compression format
+    Compresses and decompresses Brotli streams commonly used to deliver web content.
 WEBSITE
     https://github.com/google/brotli/
 DEPENDENCIES

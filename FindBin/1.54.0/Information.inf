@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     FindBin
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Locate directory of original Perl script
+    Locates a running Perl script so it can find libraries relative to its own directory.
 WEBSITE
     https://metacpan.org/dist/FindBin
 DEPENDENCIES

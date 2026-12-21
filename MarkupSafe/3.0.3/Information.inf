@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     MarkupSafe
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Safely add untrusted strings to HTML/XML markup
+    Escapes text inserted into HTML and XML templates while preserving trusted markup.
 WEBSITE
     https://pypi.org/project/MarkupSafe/
 OPTIONS

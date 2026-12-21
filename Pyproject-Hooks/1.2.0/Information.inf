@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Pyproject-Hooks
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Wrappers to call pyproject.toml-based build backend hooks.
+    Invokes Python packaging backend hooks when building wheels and source distributions.
 WEBSITE
     https://pypi.org/project/pyproject-hooks/
 OPTIONS

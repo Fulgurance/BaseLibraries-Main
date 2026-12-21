@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Html5lib
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    HTML parser based on the WHATWG HTML specification
+    Parses HTML in Python using the error recovery rules followed by web browsers.
 WEBSITE
     https://pypi.org/project/html5lib/
 OPTIONS

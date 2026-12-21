@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Ncurses
 VERSION
@@ -7,13 +5,13 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    The free software ncurses library emulation of curses
+    Builds text interfaces with terminal-independent screen updates and keyboard input.
 WEBSITE
     https://invisible-island.net/ncurses/announce.html
 DEPENDENCIES
     @ProgrammingTools-Main:Binutils>=2.43.0
     @ProgrammingTools-Main:Gcc>=14.2.0
-    @Components-Main:C-Library>=0.2.0
+    Component:C-Library
 OPTIONS
     name: 32Bits
     description: Enable 32 bits support

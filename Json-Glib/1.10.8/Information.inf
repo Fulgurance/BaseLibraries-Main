@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Json-Glib
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    JSON-GLib implements a full JSON parser and generator using GLib and GObject, and integrates JSON with GLib data types.
+    Integrates JSON parsing and generation with GLib data structures and GObject types.
 WEBSITE
     https://gitlab.gnome.org/GNOME/json-glib
 DEPENDENCIES

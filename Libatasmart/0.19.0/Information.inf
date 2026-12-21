@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Libatasmart
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Reading and Parsing Library
+    Queries SMART disk health data and interprets drive attributes for storage monitors.
 WEBSITE
     https://github.com/libatasmart/libatasmart
 DEPENDENCIES

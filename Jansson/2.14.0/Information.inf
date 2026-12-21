@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Jansson
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    C library for encoding, decoding and manipulating JSON data
+    Reads, validates and serialises JSON values through a reference-counted C interface.
 WEBSITE
     https://github.com/akheron/jansson
 DEPENDENCIES

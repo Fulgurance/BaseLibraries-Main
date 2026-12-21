@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Libbsd
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Utility functions from BSD systems
+    Makes common BSD library routines available to software ported to other Unix systems.
 WEBSITE
     https://gitlab.freedesktop.org/libbsd/libbsd
 DEPENDENCIES

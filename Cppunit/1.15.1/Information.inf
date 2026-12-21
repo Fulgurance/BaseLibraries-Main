@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Cppunit
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    C++ port of the famous JUnit framework for unit testing
+    Runs unit tests for C++ classes and organises related test cases into reusable suites.
 WEBSITE
     https://freedesktop.org/wiki/Software/cppunit/
 DEPENDENCIES

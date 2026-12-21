@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Archive-Zip
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Provide an interface to ZIP archive files
+    Lets Perl applications read, update and extract individual members of ZIP archives.
 WEBSITE
     https://metacpan.org/pod/Archive::Zip
 DEPENDENCIES

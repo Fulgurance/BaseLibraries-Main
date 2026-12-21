@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Lmdb
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Ultra-fast, ultra-compact, crash-proof, key-value, embedded data store
+    Stores ordered key and value pairs in a memory-mapped transactional database.
 WEBSITE
     https://www.symas.com/mdb
 DEPENDENCIES

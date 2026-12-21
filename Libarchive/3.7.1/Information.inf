@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Libarchive
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Multi-format archive and compression library
+    Reads and writes archive formats and compression streams through a common C API.
 WEBSITE
     https://github.com/libarchive/libarchive
 DEPENDENCIES

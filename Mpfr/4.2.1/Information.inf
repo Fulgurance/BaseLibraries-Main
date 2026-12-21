@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Mpfr
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    C library for multiple-precision floating-point computations with correct rounding
+    Performs correctly rounded floating-point calculations at user-selected precision.
 WEBSITE
     https://www.mpfr.org/
 DEPENDENCIES

@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Libfyaml
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Fully feature complete YAML parser and emitter, supporting the latest YAML spec and passing the full YAML testsuite.
+    Parses YAML documents and emits structured data while retaining source information.
 WEBSITE
     https://github.com/pantoniou/libfyaml
 DEPENDENCIES

@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Libelf
 VERSION
@@ -7,16 +5,16 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Library for handling ELF (Executable and Linkable Format) files
+    Reads and modifies ELF object files, executable headers and shared library sections.
 WEBSITE
     https://sourceware.org/elfutils/
 DEPENDENCIES
     @BaseLibraries-Main:Zlib>=1.2.13
 
     C-Library = Musl ?
-        @Components-Main:C-Library-Argp-Implementation>=0.1.0
-        @Components-Main:C-Library-Fts-Implementation>=0.1.0
-        @Components-Main:C-Library-Obstack-Implementation>=0.1.0
+        Implementation:Argp
+        Implementation:Fts
+        Implementation:Obstack
 OPTIONS
     name: 32Bits
     description: Enable 32 bits support

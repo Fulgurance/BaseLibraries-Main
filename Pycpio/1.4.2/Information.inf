@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Pycpio
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Python library for CPIO manipulation
+    Creates and reads cpio archives directly from Python programs and build scripts.
 WEBSITE
     https://github.com/desultory/pycpio
 OPTIONS

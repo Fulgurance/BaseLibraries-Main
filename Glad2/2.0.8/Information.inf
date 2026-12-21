@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Glad2
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Multi-Language GL/GLES/EGL/GLX/WGL Loader-Generator based on the official specs
+    Generates language bindings for graphics APIs from their official specifications.
 WEBSITE
     https://pypi.org/project/glad2/
 OPTIONS

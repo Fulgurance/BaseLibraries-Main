@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Libtool
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Generic library support script that hides the complexity of using shared libraries behind a consistent, portable interface
+    Simplifies building and installing portable shared libraries across Unix platforms.
 WEBSITE
     https://www.gnu.org/software/libtool/
 DEPENDENCIES

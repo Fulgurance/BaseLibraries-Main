@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Appstream
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Tools and libraries to work with AppStream metadata
+    Reads application metadata for software centres and validates AppStream catalogues.
 WEBSITE
     https://github.com/ximion/appstream
 DEPENDENCIES

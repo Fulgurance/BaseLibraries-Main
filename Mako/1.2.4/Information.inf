@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Mako
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Mako Templates for Python
+    Renders templates containing Python expressions and reusable inheritance blocks.
 WEBSITE
     https://pypi.org/project/Mako/
 OPTIONS

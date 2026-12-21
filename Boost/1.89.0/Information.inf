@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Boost
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Free peer-reviewed portable C++ source libraries
+    Extends C++ with libraries for containers, algorithms, networking and concurrency.
 WEBSITE
     https://github.com/boostorg/boost
 DEPENDENCIES

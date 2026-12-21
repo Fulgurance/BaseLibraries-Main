@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Pycairo
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Python bindings for cairo
+    Lets Python programs draw vector graphics on images, documents and display surfaces.
 WEBSITE
     https://pypi.org/project/pycairo/
 DEPENDENCIES

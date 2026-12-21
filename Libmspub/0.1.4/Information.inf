@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Libmspub
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Library that parses the file format of Microsoft Publisher documents
+    Reads Microsoft Publisher documents for import into compatible office applications.
 WEBSITE
     https://wiki.documentfoundation.org/DLP/Libraries/libmspub
 DEPENDENCIES

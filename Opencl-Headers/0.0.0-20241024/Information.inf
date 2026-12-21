@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Opencl-Headers
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Khronos OpenCL-Headers
+    Defines the C types and function declarations required to compile OpenCL applications.
 WEBSITE
     https://github.com/KhronosGroup/OpenCL-Headers
 DEPENDENCIES

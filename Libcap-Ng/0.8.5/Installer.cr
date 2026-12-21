@@ -1,0 +1,25 @@
+class Target < ISM::Software
+
+    def configure
+        super
+
+        configureSource(arguments:  "--prefix=/usr      \
+                                    --disable-static    \
+                                    --without-python3",
+                        path:       buildDirectoryPath)
+    end
+
+    def build
+        super
+
+        makeSource(path: buildDirectoryPath)
+    end
+
+    def prepareInstallation
+        super
+
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} install",
+                    path:       buildDirectoryPath)
+    end
+
+end

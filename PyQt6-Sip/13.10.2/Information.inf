@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     PyQt6-Sip
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    A Python bindings generator for C/C++ libraries
+    Supplies the SIP runtime used by Python bindings for the Qt 6 application framework.
 WEBSITE
     https://pypi.org/project/PyQt6-sip/
 OPTIONS

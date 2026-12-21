@@ -1,5 +1,3 @@
-PORT
-    BaseLibraries-Main
 NAME
     Packaging
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Core utilities for Python packages.
+    Interprets Python package versions, dependency requirements and compatibility tags.
 WEBSITE
     https://pypi.org/project/packaging/
 OPTIONS
