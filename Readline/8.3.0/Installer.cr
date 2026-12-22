@@ -3,25 +3,25 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr                          \
+        runConfigureCommand(arguments:  "--prefix=/usr                          \
                                     --disable-static                        \
                                     --with-curses                           \
                                     --disable-doc",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def build
         super
 
-        makeSource( arguments:  "SHLIB_LIBS=\"-lncursesw\"",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "SHLIB_LIBS=\"-lncursesw\"",
+                    path:       buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "SHLIB_LIBS=\"-lncursesw\" DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "SHLIB_LIBS=\"-lncursesw\" DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end

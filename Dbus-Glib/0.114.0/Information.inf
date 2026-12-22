@@ -11,3 +11,9 @@ WEBSITE
 DEPENDENCIES
     @Utilities-Main:Dbus>=1.12.20
     @BaseLibraries-Main:Glib>=2.68.4
+ALLOWEDLOCALTOOLS
+    name: Autogen
+    type: Script
+    location: Source
+    path: autogen.sh
+    phases: Configure

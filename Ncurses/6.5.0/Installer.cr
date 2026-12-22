@@ -1,17 +1,17 @@
 class Target < ISM::Software
     
     def prepare
-        if option("Pass1")
+        if option(name: "Pass1")
             @buildDirectory = true
             super
 
-            configureSource(path: buildDirectoryPath)
+            runConfigureCommand(path: buildPath)
 
-            makeSource( arguments:  "-C include",
-                        path:       buildDirectoryPath)
+            runMakeCommand( arguments:  "-C include",
+                        path:       buildPath)
 
-            makeSource( arguments:  "-C progs tic",
-                        path:       buildDirectoryPath)
+            runMakeCommand( arguments:  "-C progs tic",
+                        path:       buildPath)
         else
             super
         end
@@ -20,10 +20,10 @@ class Target < ISM::Software
     def configure
         super
 
-        if option("Pass1")
-            configureSource(arguments:  "--prefix=/usr                                                  \
+        if option(name: "Pass1")
+            runConfigureCommand(arguments:  "--prefix=/usr                                                  \
                                         --host=#{chrootSystemTarget}                             \
-                                        --build=$(./../config.guess)                                    \
+                                        --build=#{getLocalToolOutput(name: "ConfigGuess")}                                    \
                                         --mandir=/usr/share/man                                         \
                                         --with-manpage-format=normal                                    \
                                         --with-shared                                                   \
@@ -33,10 +33,10 @@ class Target < ISM::Software
                                         --without-ada                                                   \
                                         --disable-stripping                                             \
                                         --enable-widec",
-                            path:       buildDirectoryPath,
+                            path:       buildPath,
                             environment:    {"CFLAGS" => "-std=gnu17"})
         else
-            configureSource(arguments:  "--prefix=/usr          \
+            runConfigureCommand(arguments:  "--prefix=/usr          \
                                         --mandir=/usr/share/man \
                                         --with-shared           \
                                         --without-debug         \
@@ -45,7 +45,7 @@ class Target < ISM::Software
                                         --enable-pc-files       \
                                         --enable-widec          \
                                         --with-pkg-config-libdir=/usr/lib/pkgconfig",
-                            path:       buildDirectoryPath,
+                            path:       buildPath,
                             environment:    {"CFLAGS" => "-std=gnu17"})
         end
     end
@@ -53,54 +53,54 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        if option("Pass1")
-            fileWriteData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libncurses.so",
-                            "INPUT(-lncursesw)")
+        if option(name: "Pass1")
+            writeFile( path: "#{stagedPath}usr/lib/libncurses.so",
+                            data: "INPUT(-lncursesw)")
         else
-            fileWriteData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libncurses.so",
-                            "INPUT(-lncursesw)")
+            writeFile( path: "#{stagedPath}usr/lib/libncurses.so",
+                            data: "INPUT(-lncursesw)")
 
-            fileWriteData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libform.so",
-                            "INPUT(-lformw)")
+            writeFile( path: "#{stagedPath}usr/lib/libform.so",
+                            data: "INPUT(-lformw)")
 
-            fileWriteData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libpanel.so",
-                            "INPUT(-lpanelw)")
+            writeFile( path: "#{stagedPath}usr/lib/libpanel.so",
+                            data: "INPUT(-lpanelw)")
 
-            fileWriteData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libmenu.so",
-                            "INPUT(-lmenuw)")
+            writeFile( path: "#{stagedPath}usr/lib/libmenu.so",
+                            data: "INPUT(-lmenuw)")
 
-            fileWriteData( "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libcursesw.so",
-                            "INPUT(-lncursesw)")
+            writeFile( path: "#{stagedPath}usr/lib/libcursesw.so",
+                            data: "INPUT(-lncursesw)")
         end
 
-        if !option("Pass1")
-            makeLink(   target: "ncursesw.pc",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/pkgconfig/ncurses.pc",
+        if !option(name: "Pass1")
+            createSymlink(   target: "ncursesw.pc",
+                        path:   "#{stagedPath}usr/lib/pkgconfig/ncurses.pc",
                         type:   :symbolicLinkByOverwrite)
 
-            makeLink(   target: "formw.pc",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/pkgconfig/form.pc",
+            createSymlink(   target: "formw.pc",
+                        path:   "#{stagedPath}usr/lib/pkgconfig/form.pc",
                         type:   :symbolicLinkByOverwrite)
 
-            makeLink(   target: "panelw.pc",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/pkgconfig/panel.pc",
+            createSymlink(   target: "panelw.pc",
+                        path:   "#{stagedPath}usr/lib/pkgconfig/panel.pc",
                         type:   :symbolicLinkByOverwrite)
 
-            makeLink(   target: "menuw.pc",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/pkgconfig/menu.pc",
+            createSymlink(   target: "menuw.pc",
+                        path:   "#{stagedPath}usr/lib/pkgconfig/menu.pc",
                         type:   :symbolicLinkByOverwrite)
 
-            makeLink(   target: "libncurses.so",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}usr/lib/libcurses.so",
+            createSymlink(   target: "libncurses.so",
+                        path:   "#{stagedPath}usr/lib/libcurses.so",
                         type:   :symbolicLinkByOverwrite)
         end
     end

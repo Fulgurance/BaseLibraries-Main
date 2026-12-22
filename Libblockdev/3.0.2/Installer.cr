@@ -3,29 +3,29 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr                                                  \
+        runConfigureCommand(arguments:  "--prefix=/usr                                                  \
                                     --sysconfdir=/etc                                               \
                                     --with-python3                                                  \
-                                    #{option("Volume-Key") ? "--with-escrow" : "--without-escrow"}  \
+                                    #{option(name: "Volume-Key") ? "--with-escrow" : "--without-escrow"}  \
                                     --without-gtk-doc                                               \
-                                    #{option("Parted") ? "--with-lvm" : "--without-lvm"}            \
-                                    #{option("Parted") ? "--with-lvm_dbus" : "--without-lvm_dbus"}  \
+                                    #{option(name: "Parted") ? "--with-lvm" : "--without-lvm"}            \
+                                    #{option(name: "Parted") ? "--with-lvm_dbus" : "--without-lvm_dbus"}  \
                                     --without-nvdimm                                                \
-                                    #{option("Parted") ? "--with-tools" : "--without-tools"}",
-                        path:   buildDirectoryPath)
+                                    #{option(name: "Parted") ? "--with-tools" : "--without-tools"}",
+                        path:   buildPath)
     end
 
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end

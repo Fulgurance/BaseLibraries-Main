@@ -1,7 +1,7 @@
 class Target < ISM::Software
 
     def prepare
-        if option("Minizip")
+        if option(name: "Minizip")
             @buildDirectory = true
             @buildDirectoryNames["Minizip"] = "contrib/minizip/"
         end
@@ -12,41 +12,43 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr",
-                        path:       buildDirectoryPath)
+        runConfigureCommand(arguments:  "--prefix=/usr",
+                        path:       buildPath)
+
+        if option(name: "Minizip")
+            runAutoreconfCommand(   arguments:  "-fiv",
+                                    path:       buildPath(entry: "Minizip"))
+
+            runConfigureCommand(arguments:          "--prefix=/usr  \
+                                                --enable-shared \
+                                                --disable-static",
+                            path:               buildPath(entry: "Minizip"),
+                            relatedToMainBuild: false)
+        end
     end
 
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
 
-
-        if option("Minizip")
-            runAutoreconfCommand(   arguments:  "-fiv",
-                                    path:       buildDirectoryPath(entry: "Minizip"))
-
-            configureSource(arguments:          "--prefix=/usr  \
-                                                --enable-shared \
-                                                --disable-static",
-                            path:               buildDirectoryPath(entry: "Minizip"),
-                            relatedToMainBuild: false)
-
-            makeSource(path: buildDirectoryPath(entry: "Minizip"))
+        if option(name: "Minizip")
+            runMakeCommand(arguments: "zlib_top_builddir=\"#{buildPath}\"",
+                       path: buildPath(entry: "Minizip"))
         end
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        deleteFile("#{builtSoftwareDirectoryPath}/#{rootPath}/usr/lib/libz.a")
+        deleteFile(path: "#{stagedPath}/usr/lib/libz.a")
 
-        if option("Minizip")
-            makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} install",
-                        path:       buildDirectoryPath(entry: "Minizip"))
+        if option(name: "Minizip")
+            runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                        path:       buildPath(entry: "Minizip"))
         end
     end
 

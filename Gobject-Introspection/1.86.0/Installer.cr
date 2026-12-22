@@ -9,25 +9,25 @@ class Target < ISM::Software
         super
 
         runMesonCommand(arguments:  "setup --reconfigure    \
-                                    -Dpython=\"${PYTHON}\" \
+                                    -Dpython=\"#{get(variable: "PYTHON")}\" \
                                     --prefix=/usr           \
                                     --buildtype=release     \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

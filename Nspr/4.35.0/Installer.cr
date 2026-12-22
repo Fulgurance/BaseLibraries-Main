@@ -3,14 +3,14 @@ class Target < ISM::Software
     def prepare
         super
 
-        fileDeleteLine("#{buildDirectoryPath}pr/src/misc/Makefile.in",54)
+        deleteFileLine(path: "#{buildPath}pr/src/misc/Makefile.in",lineNumber: 54)
 
-        fileReplaceTextAtLineNumber(path:       "#{buildDirectoryPath}config/rules.mk",
+        replaceFileTextAtLine(path:       "#{buildPath}config/rules.mk",
                                     text:       "$(SHARED_LIBRARY)",
                                     newText:    "$(LIBRARY) $(SHARED_LIBRARY)",
                                     lineNumber: 116)
 
-        fileReplaceTextAtLineNumber(path:       "#{buildDirectoryPath}config/rules.mk",
+        replaceFileTextAtLine(path:       "#{buildPath}config/rules.mk",
                                     text:       "$(SHARED_LIBRARY)",
                                     newText:    "$(LIBRARY) $(SHARED_LIBRARY)",
                                     lineNumber: 125)
@@ -19,24 +19,24 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr  \
+        runConfigureCommand(arguments:  "--prefix=/usr  \
                                     --with-mozilla  \
                                     --with-pthreads \
                                     --enable-64bit",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end

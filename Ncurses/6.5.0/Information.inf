@@ -27,3 +27,22 @@ OPTIONS
     description: Enable the phase 1 of the cross toolchain building
     dependencies:
         @Utilities-Main:M4>=1.4.19(Pass1)
+ALLOWEDLOCALTOOLS
+    name: ConfigGuess
+    type: Script
+    location: Source
+    path: config.guess
+    checksum: 451e3b3b05985fb3a06682c706e3b1d13e1bda962be6e4e04ed2d3950700722f50c90e5a6c85535a1519f9f5bb2de14074ff0b914ea7479a29185d71007ebb62
+    passes: Pass1
+    phases: Configure
+
+    name: Tic
+    type: Binary
+    location: Build
+    path: progs/tic
+    passes: Pass1
+    buildPhase: Prepare
+    commands:
+        Configure
+        Make
+    phases: Build

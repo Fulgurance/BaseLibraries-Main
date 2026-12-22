@@ -3,15 +3,15 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( arguments:  "prefix=/usr lib=lib",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "prefix=/usr lib=lib",
+                    path:       buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "prefix=#{builtSoftwareDirectoryPath}/#{rootPath}usr lib=lib install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "prefix=#{stagedPath}usr lib=lib install",
+                    path:       buildPath)
     end
 
 end

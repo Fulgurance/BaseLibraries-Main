@@ -9,20 +9,20 @@ class Target < ISM::Software
         super
 
         runQmakeCommand(arguments:  "..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "INSTALL_ROOT=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "INSTALL_ROOT=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end

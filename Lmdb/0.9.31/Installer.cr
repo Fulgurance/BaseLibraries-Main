@@ -9,9 +9,9 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
 
-        fileReplaceText(path:       "#{buildDirectoryPath}Makefile",
+        replaceFileText(path:       "#{buildPath}Makefile",
                         text:       "liblmdb.a",
                         newText:    "")
     end
@@ -19,8 +19,8 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "prefix=/usr DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "prefix=/usr DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end

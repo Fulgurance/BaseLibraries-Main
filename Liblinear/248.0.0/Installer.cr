@@ -3,23 +3,23 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( arguments:  "lib",
-                    path: buildDirectoryPath)
+        runMakeCommand( arguments:  "lib",
+                    path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/include")
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib")
+        createDirectory(path: "#{stagedPath}/usr/include")
+        createDirectory(path: "#{stagedPath}/usr/lib")
 
-        copyFile(   "#{buildDirectoryPath}/linear.h",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}/usr/include/linear.h")
-        copyFile(   "#{buildDirectoryPath}/liblinear.so.6",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/liblinear.so.6")
+        copyFile(   path: "#{buildPath}/linear.h",
+                    targetPath: "#{stagedPath}/usr/include/linear.h")
+        copyFile(   path: "#{buildPath}/liblinear.so.6",
+                    targetPath: "#{stagedPath}/usr/lib/liblinear.so.6")
 
-        makeLink(   target: "liblinear.so.6",
-                    path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/liblinear.so",
+        createSymlink(   target: "liblinear.so.6",
+                    path:   "#{stagedPath}/usr/lib/liblinear.so",
                     type:   :symbolicLinkByOverwrite)
     end
 

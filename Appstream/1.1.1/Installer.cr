@@ -11,23 +11,23 @@ class Target < ISM::Software
         runMesonCommand(arguments:  "setup --reconfigure                                        \
                                     --prefix=/usr                                               \
                                     --buildtype=release                                         \
-                                    -Dgir=#{option("Gobject-Introspection") ? "true" : "false"} \
+                                    -Dgir=#{option(name: "Gobject-Introspection") ? "true" : "false"} \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

@@ -9,13 +9,13 @@ class Target < ISM::Software
     def configure
         super
 
-        if option("Qt5")
+        if option(name: "Qt5")
             runCmakeCommand(arguments:  "-DCMAKE_INSTALL_PREFIX=/usr               \
                                         -DCMAKE_BUILD_TYPE=Release                 \
                                         -DQT6=OFF                                  \
                                         -DQCA_MAN_INSTALL_DIR=/usr/share/man       \
                                         ..",
-                            path:       buildDirectoryPath("MainBuild5"))
+                            path:       buildPath(entry: "MainBuild5"))
         end
 
         runCmakeCommand(arguments:  "-DCMAKE_INSTALL_PREFIX=/usr               \
@@ -23,29 +23,29 @@ class Target < ISM::Software
                                     -DQT6=ON                                   \
                                     -DQCA_MAN_INSTALL_DIR=/usr/share/man       \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        if option("Qt5")
-            makeSource(path: buildDirectoryPath("MainBuild5"))
+        if option(name: "Qt5")
+            runMakeCommand(path: buildPath(entry: "MainBuild5"))
         end
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
-        if option("Qt5")
-            makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath("MainBuild5"))
+        if option(name: "Qt5")
+            runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath(entry: "MainBuild5"))
         end
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end

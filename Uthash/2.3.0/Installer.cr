@@ -3,10 +3,10 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}/usr/include")
+        createDirectory(path: "#{stagedPath}/usr/include")
 
-        copyFile(   "#{buildDirectoryPath}/include/*",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}/usr/include/")
+        copyFile(   path: "#{buildPath}/include/*",
+                    targetPath: "#{stagedPath}/usr/include/")
     end
 
 end

@@ -3,7 +3,7 @@ class Target < ISM::Software
     def prepare
         super
 
-        fileReplaceText(path:       "#{buildDirectoryPath}/Makefile.sharedlibrary",
+        replaceFileText(path:       "#{buildPath}/Makefile.sharedlibrary",
                         text:       "-Os",
                         newText:    "-O2")
     end
@@ -11,15 +11,15 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( arguments:  "-f Makefile.sharedlibrary INSTALL_PREFIX=/usr",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "-f Makefile.sharedlibrary INSTALL_PREFIX=/usr",
+                    path:       buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "-f Makefile.sharedlibrary DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} INSTALL_PREFIX=/usr install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "-f Makefile.sharedlibrary DESTDIR=#{stagedPath} INSTALL_PREFIX=/usr install",
+                    path:       buildPath)
     end
 
 end

@@ -3,26 +3,26 @@ class Target < ISM::Software
     def configure
         super
 
-        runFile(file:       "bootstrap.sh",
-                arguments:  "--prefix=#{builtSoftwareDirectoryPath}#{rootPath}usr \
-                            --with-python=\"${PYTHON}\"",
-                path:       buildDirectoryPath)
+        runLocalTool(name: "Bootstrap",
+                arguments:  "--prefix=#{stagedPath}usr \
+                            --with-python=\"#{get(variable: "PYTHON")}\"",
+                path:       buildPath)
     end
 
     def build
         super
 
-        runFile(file:       "b2",
+        runLocalTool(name: "B2",
                 arguments:  "stage #{makeOptions} threading=multi link=shared",
-                path:       buildDirectoryPath)
+                path:       buildPath)
     end
 
     def prepareInstallation
         super
 
-        runFile(file:       "b2",
+        runLocalTool(name: "B2",
                 arguments:  "install threading=multi link=shared",
-                path:       buildDirectoryPath)
+                path:       buildPath)
     end
 
 end

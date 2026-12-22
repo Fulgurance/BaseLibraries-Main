@@ -12,24 +12,24 @@ class Target < ISM::Software
                                         -DCMAKE_INSTALL_LIBDIR=/usr/lib \
                                         -DBUILD_SHARED_LIBS=ON          \
                                         -DFMT_TEST=OFF                  \
-                                        -B #{buildDirectoryPath}        \
+                                        -B #{buildPath}        \
                                         -G Ninja",
-                        path:           mainWorkDirectoryPath)
+                        path:           sourcePath)
     end
 
     def build
         super
 
-        runCmakeCommand(arguments:      "--build #{buildDirectoryPath}",
-                        path:           mainWorkDirectoryPath)
+        runCmakeCommand(arguments:      "--build #{buildPath}",
+                        path:           sourcePath)
     end
 
     def prepareInstallation
         super
 
-        runCmakeCommand(arguments:      "--install #{buildDirectoryPath}",
-                        path:           mainWorkDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+        runCmakeCommand(arguments:      "--install #{buildPath}",
+                        path:           sourcePath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

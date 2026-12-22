@@ -10,3 +10,9 @@ WEBSITE
     https://pyyaml.org/wiki/LibYAML
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+ALLOWEDLOCALTOOLS
+    name: Bootstrap
+    type: Script
+    location: Source
+    path: bootstrap
+    phases: Configure

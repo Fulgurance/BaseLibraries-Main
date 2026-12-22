@@ -3,27 +3,27 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr                                      \
+        runConfigureCommand(arguments:  "--prefix=/usr                                      \
                                     --sysconfdir=/etc                                   \
                                     --disable-static                                    \
                                     --with-history                                      \
-                                    --with-python=\"${PYTHON}\"                      \
-                                    #{option("Icu") ? "--with-icu" : "--without-icu"}   \
+                                    --with-python=\"#{get(variable: "PYTHON")}\"                      \
+                                    #{option(name: "Icu") ? "--with-icu" : "--without-icu"}   \
                                     --disable-doc",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end

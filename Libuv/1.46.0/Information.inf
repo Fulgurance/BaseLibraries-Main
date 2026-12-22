@@ -10,3 +10,9 @@ WEBSITE
     https://libuv.org/
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+ALLOWEDLOCALTOOLS
+    name: Autogen
+    type: Script
+    location: Source
+    path: autogen.sh
+    phases: Configure

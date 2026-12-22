@@ -3,14 +3,14 @@ class Target < ISM::Software
     def prepare
         super
 
-        runAutoconfCommand(path: buildDirectoryPath)
+        runAutoconfCommand(path: buildPath)
     end
 
     def configure
         super
 
-        if option("Server")
-            configureSource(arguments:  "--prefix=/usr              \
+        if option(name: "Server")
+            runConfigureCommand(arguments:  "--prefix=/usr              \
                                         --sysconfdir=/etc           \
                                         --localstatedir=/var        \
                                         --libexecdir=/usr/lib       \
@@ -30,52 +30,52 @@ class Target < ISM::Software
                                         --disable-sql               \
                                         --disable-wt                \
                                         --enable-overlays=mod",
-                            path:       buildDirectoryPath)
+                            path:       buildPath)
         else
-            configureSource(arguments:  "--prefix=/usr              \
+            runConfigureCommand(arguments:  "--prefix=/usr              \
                                         --sysconfdir=/etc           \
                                         --disable-static            \
                                         --enable-dynamic            \
                                         --enable-versioning=yes     \
                                         --disable-debug             \
                                         --disable-slapd",
-                            path:       buildDirectoryPath)
+                            path:       buildPath)
         end
     end
     
     def build
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} depend",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} depend",
+                    path:       buildPath)
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath}",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath}",
+                    path:       buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        if option("Server")
-            makeDirectory("#{builtSoftwareDirectoryPath}/#{rootPath}/var/lib/openldap")
-            makeDirectory("#{builtSoftwareDirectoryPath}/#{rootPath}/etc/openldap/slapd.d")
+        if option(name: "Server")
+            createDirectory(path: "#{stagedPath}/var/lib/openldap")
+            createDirectory(path: "#{stagedPath}/etc/openldap/slapd.d")
 
-            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}/#{rootPath}/etc/openldap/slapd.conf",
+            replaceFileText(path:       "#{stagedPath}/etc/openldap/slapd.conf",
                             text:       ".la",
                             newText:    ".so")
 
-            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}/#{rootPath}/etc/openldap/slapd.ldif",
+            replaceFileText(path:       "#{stagedPath}/etc/openldap/slapd.ldif",
                             text:       ".la",
                             newText:    ".so")
 
-            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}/#{rootPath}/etc/openldap/slapd.conf.default}",
+            replaceFileText(path:       "#{stagedPath}/etc/openldap/slapd.conf.default}",
                             text:       ".la",
                             newText:    ".so")
 
-            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}/#{rootPath}/etc/openldap/slapd.ldif.default}",
+            replaceFileText(path:       "#{stagedPath}/etc/openldap/slapd.ldif.default}",
                             text:       ".la",
                             newText:    ".so")
         end

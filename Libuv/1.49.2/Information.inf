@@ -13,3 +13,9 @@ DEPENDENCIES
     @ProgrammingTools-Main:Automake>=1.17.0
     @SecuritySoftwares-Main:Acl>=2.3.2
     @BaseLibraries-Main:Libtool>=2.5.3
+ALLOWEDLOCALTOOLS
+    name: Autogen
+    type: Script
+    location: Source
+    path: autogen.sh
+    phases: Configure
