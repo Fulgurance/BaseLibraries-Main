@@ -13,3 +13,13 @@ DEPENDENCIES
     @BaseLibraries-Main:Icu>=73.2.0
     @BaseLibraries-Main:Libxml2>=2.10.4
     @Utilities-Main:Intltool>=0.51.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static --disable-doc
+    phases: Configure

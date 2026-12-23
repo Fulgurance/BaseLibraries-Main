@@ -4,12 +4,13 @@ class Target < ISM::Software
         super
 
         runLocalTool(name: "Autogen",
-                path:   buildPath)
+                     path: buildPath)
 
-        runConfigureCommand(arguments:  "--prefix=/usr      \
-                                    --sysconfdir=/etc   \
-                                    --disable-static",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr      \
+                                 --sysconfdir=/etc   \
+                                 --disable-static",
+                     path: buildPath)
     end
 
     def build

@@ -3,14 +3,15 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr                                      \
-                                    --sysconfdir=/etc                                   \
-                                    --disable-static                                    \
-                                    --with-history                                      \
-                                    --with-python=\"#{get(variable: "PYTHON")}\"                      \
-                                    #{option(name: "Icu") ? "--with-icu" : "--without-icu"}   \
-                                    --disable-doc",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr                                      \
+                                 --sysconfdir=/etc                                   \
+                                 --disable-static                                    \
+                                 --with-history                                      \
+                                 --with-python=\"#{get(variable: "PYTHON")}\"                      \
+                                 #{option(name: "Icu") ? "--with-icu" : "--without-icu"}   \
+                                 --disable-doc",
+                     path: buildPath)
     end
     
     def build

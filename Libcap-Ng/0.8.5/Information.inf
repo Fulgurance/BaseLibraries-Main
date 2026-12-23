@@ -10,3 +10,13 @@ WEBSITE
     https://people.redhat.com/sgrubb/libcap-ng/
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0(Pass3)
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static --without-python3
+    phases: Configure

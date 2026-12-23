@@ -28,6 +28,11 @@ OPTIONS
     dependencies:
         @Utilities-Main:M4>=1.4.19(Pass1)
 ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Prepare Configure
     name: ConfigGuess
     type: Script
     location: Source
@@ -46,3 +51,10 @@ ALLOWEDLOCALTOOLS
         Configure
         Make
     phases: Build
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --host=${chrootSystemTarget} --build=${triplet} --mandir=/usr/share/man --with-manpage-format=normal --with-shared --without-normal --with-cxx-shared --without-debug --without-ada --disable-stripping --enable-widec
+    phases: Configure
+    tool: Configure
+    sequence: --prefix=/usr --mandir=/usr/share/man --with-shared --without-debug --without-normal --with-cxx-shared --enable-pc-files --enable-widec --with-pkg-config-libdir=/usr/lib/pkgconfig
+    phases: Configure

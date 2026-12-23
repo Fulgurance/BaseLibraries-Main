@@ -11,3 +11,13 @@ WEBSITE
 DEPENDENCIES
     @BaseLibraries-Main:Gmp>=6.3.0
     @BaseLibraries-Main:Mpfr>=4.2.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static --disable-doc
+    phases: Configure

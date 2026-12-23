@@ -35,3 +35,13 @@ OPTIONS
     description: Enable postgresql support
     dependencies:
         @DatabaseLibraries-Main:Postgresql>=15.4.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static
+    phases: Configure

@@ -19,11 +19,12 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr  \
-                                    --with-mozilla  \
-                                    --with-pthreads \
-                                    --enable-64bit",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr  \
+                                 --with-mozilla  \
+                                 --with-pthreads \
+                                 --enable-64bit",
+                     path: buildPath)
     end
 
     def build

@@ -10,3 +10,13 @@ WEBSITE
     https://sourceforge.net/p/libwpd/librevenge/ci/master/tree/
 DEPENDENCIES
     @BaseLibraries-Main:Cppunit>=1.15.1
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static --without-docs
+    phases: Configure

@@ -10,3 +10,13 @@ WEBSITE
     https://www.pcre.org/
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-doc --enable-unicode-properties --enable-pcre16 --enable-pcre32 --enable-pcregrep-libz --enable-pcregrep-libbz2 --enable-pcretest-libreadline --disable-static
+    phases: Configure

@@ -6,10 +6,11 @@ class Target < ISM::Software
         runAutoreconfCommand(   arguments:  "-fiv",
                                 path:       buildPath)
 
-        runConfigureCommand(arguments:  "--prefix=/usr  \
-                                    --enable-shared \
-                                    --disable-static",
-                        path: buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr  \
+                                 --enable-shared \
+                                 --disable-static",
+                     path: buildPath)
     end
 
     def build

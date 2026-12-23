@@ -3,10 +3,11 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr          \
-                                    --disable-debuginfod    \
-                                    --enable-libdebuginfod=dummy",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr          \
+                                 --disable-debuginfod    \
+                                 --enable-libdebuginfod=dummy",
+                     path: buildPath)
     end
 
     def build

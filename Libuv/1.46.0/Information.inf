@@ -11,8 +11,17 @@ WEBSITE
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
 ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
     name: Autogen
     type: Script
     location: Source
     path: autogen.sh
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static
     phases: Configure

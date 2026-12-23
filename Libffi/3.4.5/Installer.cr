@@ -3,11 +3,12 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr                          \
-                                    --disable-static                        \
-                                    --with-gcc-arch=native                  \
-                                    --disable-exec-static-tramp",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr                          \
+                                 --disable-static                        \
+                                 --with-gcc-arch=native                  \
+                                 --disable-exec-static-tramp",
+                     path: buildPath)
     end
 
     def build

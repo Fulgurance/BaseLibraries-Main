@@ -10,8 +10,9 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "-p #{stagedPath}usr",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "-p #{stagedPath}usr",
+                     path: buildPath)
     end
 
     def prepareInstallation

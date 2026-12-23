@@ -10,3 +10,13 @@ WEBSITE
     https://github.com/lloyd/yajl
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: -p ${stagedPath}usr
+    phases: Configure

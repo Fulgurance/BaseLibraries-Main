@@ -23,3 +23,21 @@ OPTIONS
 
     name: Minizip
     description: Enable minizip support
+ALLOWEDLOCALTOOLS
+    name: Minizip
+    type: Script
+    location: Source
+    path: contrib/minizip/configure
+    phases: Configure
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr
+    phases: Configure
+    tool: Minizip
+    sequence: --prefix=/usr --enable-shared --disable-static
+    phases: Configure

@@ -16,3 +16,13 @@ OPTIONS
     active: true
     dependencies:
         @Archivers-Main:Bzip2>=1.0.8
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-doc --enable-unicode --enable-jit --enable-pcre2-16 --enable-pcre2-32 --enable-pcre2grep-libz {{--enable-pcre2grep-libbz2|}} --disable-static
+    phases: Configure

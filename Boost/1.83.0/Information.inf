@@ -25,3 +25,13 @@ ALLOWEDLOCALTOOLS
     commands:
         Bootstrap
     phases: Build PrepareInstallation
+ALLOWEDARGUMENTS
+    tool: Bootstrap
+    sequence: --prefix=${stagedPath}usr --with-python="${python}"
+    phases: Configure
+    tool: B2
+    sequence: stage -j${buildJobs} threading=multi link=shared
+    phases: Build
+    tool: B2
+    sequence: install threading=multi link=shared
+    phases: PrepareInstallation

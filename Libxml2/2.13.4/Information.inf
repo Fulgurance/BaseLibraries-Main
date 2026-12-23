@@ -16,3 +16,13 @@ OPTIONS
     description: Enable icu support
     dependencies:
         @BaseLibraries-Main:Icu>=73.2.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --disable-static --with-history --with-python="${python}" {{--with-icu|--without-icu}} --disable-doc
+    phases: Configure

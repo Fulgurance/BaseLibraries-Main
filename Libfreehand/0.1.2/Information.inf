@@ -14,3 +14,13 @@ DEPENDENCIES
     @BaseLibraries-Main:Icu>=73.2.0
     @Utilities-Main:Lcms2>=2.14.0
     @BaseLibraries-Main:Librevenge>=0.0.5
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-werror --disable-static
+    phases: Configure

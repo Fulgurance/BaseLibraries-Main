@@ -21,3 +21,13 @@ OPTIONS
     description: Enable docbook-xsl-nons support
     dependencies:
         @Xml-Main:Docbook-Xsl-Nons>=1.79.2
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static --with-python --with-python-sys-prefix --disable-doc
+    phases: Configure

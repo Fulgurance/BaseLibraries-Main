@@ -2,10 +2,11 @@ class Target < ISM::Software
 
     def configure
         super
-        runConfigureCommand(arguments:  "--prefix=/usr                          \
-                                    --disable-static                        \
-                                    --enable-libgdbm-compat",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr                          \
+                                 --disable-static                        \
+                                 --enable-libgdbm-compat",
+                     path: buildPath)
     end
 
     def build

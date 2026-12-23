@@ -10,3 +10,13 @@ WEBSITE
     https://wiki.documentfoundation.org/DLP/Libraries/libcdr
 DEPENDENCIES
     @BaseLibraries-Main:Librevenge>=0.0.5
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static --without-docs
+    phases: Configure

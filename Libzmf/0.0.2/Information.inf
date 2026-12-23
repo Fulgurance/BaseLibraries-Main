@@ -13,3 +13,13 @@ DEPENDENCIES
     @GraphicsLibraries-Main:Libpng>=1.6.40
     @BaseLibraries-Main:Icu>=73.2.0
     @BaseLibraries-Main:Librevenge>=0.0.5
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-werror --disable-static
+    phases: Configure

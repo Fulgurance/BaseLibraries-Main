@@ -11,3 +11,13 @@ WEBSITE
 DEPENDENCIES
     @Utilities-Main:Dbus>=1.12.20
     @BaseLibraries-Main:Glib>=2.68.4
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --disable-static
+    phases: Configure

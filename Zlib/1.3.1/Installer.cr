@@ -12,18 +12,19 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr",
+                     path: buildPath)
 
         if option(name: "Minizip")
             runAutoreconfCommand(   arguments:  "-fiv",
                                     path:       buildPath(entry: "Minizip"))
 
-            runConfigureCommand(arguments:          "--prefix=/usr  \
-                                                --enable-shared \
-                                                --disable-static",
-                            path:               buildPath(entry: "Minizip"),
-                            relatedToMainBuild: false)
+            runLocalTool(name: "Minizip",
+                         arguments: "--prefix=/usr  \
+                                     --enable-shared \
+                                     --disable-static",
+                         path: buildPath(entry: "Minizip"))
         end
     end
 

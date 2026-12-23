@@ -11,3 +11,13 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingTools-Main:Autoconf>=2.72.0
     @BaseLibraries-Main:Libtool>=2.5.3
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr
+    phases: Configure

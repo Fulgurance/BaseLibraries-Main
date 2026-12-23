@@ -9,9 +9,9 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:          "--prefix=/usr",
-                        path:               buildPath,
-                        configureDirectory: @buildDirectoryNames["MainBuild"])
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr",
+                     path: buildPath)
     end
 
     def build

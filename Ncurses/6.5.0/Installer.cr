@@ -5,7 +5,8 @@ class Target < ISM::Software
             @buildDirectory = true
             super
 
-            runConfigureCommand(path: buildPath)
+            runLocalTool(name: "Configure",
+                         path: buildPath)
 
             runMakeCommand( arguments:  "-C include",
                         path:       buildPath)
@@ -21,32 +22,34 @@ class Target < ISM::Software
         super
 
         if option(name: "Pass1")
-            runConfigureCommand(arguments:  "--prefix=/usr                                                  \
-                                        --host=#{chrootSystemTarget}                             \
-                                        --build=#{getLocalToolOutput(name: "ConfigGuess")}                                    \
-                                        --mandir=/usr/share/man                                         \
-                                        --with-manpage-format=normal                                    \
-                                        --with-shared                                                   \
-                                        --without-normal                                                \
-                                        --with-cxx-shared                                               \
-                                        --without-debug                                                 \
-                                        --without-ada                                                   \
-                                        --disable-stripping                                             \
-                                        --enable-widec",
-                            path:       buildPath,
-                            environment:    {"CFLAGS" => "-std=gnu17"})
+            runLocalTool(name: "Configure",
+                         arguments: "--prefix=/usr                                                  \
+                                     --host=#{chrootSystemTarget}                             \
+                                     --build=#{getLocalToolOutput(name: "ConfigGuess")}                                    \
+                                     --mandir=/usr/share/man                                         \
+                                     --with-manpage-format=normal                                    \
+                                     --with-shared                                                   \
+                                     --without-normal                                                \
+                                     --with-cxx-shared                                               \
+                                     --without-debug                                                 \
+                                     --without-ada                                                   \
+                                     --disable-stripping                                             \
+                                     --enable-widec",
+                         path: buildPath,
+                         environment: {"CFLAGS" => "-std=gnu17"})
         else
-            runConfigureCommand(arguments:  "--prefix=/usr          \
-                                        --mandir=/usr/share/man \
-                                        --with-shared           \
-                                        --without-debug         \
-                                        --without-normal        \
-                                        --with-cxx-shared       \
-                                        --enable-pc-files       \
-                                        --enable-widec          \
-                                        --with-pkg-config-libdir=/usr/lib/pkgconfig",
-                            path:       buildPath,
-                            environment:    {"CFLAGS" => "-std=gnu17"})
+            runLocalTool(name: "Configure",
+                         arguments: "--prefix=/usr          \
+                                     --mandir=/usr/share/man \
+                                     --with-shared           \
+                                     --without-debug         \
+                                     --without-normal        \
+                                     --with-cxx-shared       \
+                                     --enable-pc-files       \
+                                     --enable-widec          \
+                                     --with-pkg-config-libdir=/usr/lib/pkgconfig",
+                         path: buildPath,
+                         environment: {"CFLAGS" => "-std=gnu17"})
         end
     end
     

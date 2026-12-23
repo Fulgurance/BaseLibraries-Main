@@ -10,36 +10,38 @@ class Target < ISM::Software
         super
 
         if option(name: "Server")
-            runConfigureCommand(arguments:  "--prefix=/usr              \
-                                        --sysconfdir=/etc           \
-                                        --localstatedir=/var        \
-                                        --libexecdir=/usr/lib       \
-                                        --disable-static            \
-                                        --enable-versioning=yes     \
-                                        --disable-debug             \
-                                        --with-tls=openssl          \
-                                        --with-cyrus-sasl           \
-                                        --without-systemd           \
-                                        --enable-dynamic            \
-                                        --enable-crypt              \
-                                        --enable-spasswd            \
-                                        --enable-slapd              \
-                                        --enable-modules            \
-                                        --enable-rlookups           \
-                                        --enable-backends=mod       \
-                                        --disable-sql               \
-                                        --disable-wt                \
-                                        --enable-overlays=mod",
-                            path:       buildPath)
+            runLocalTool(name: "Configure",
+                         arguments: "--prefix=/usr              \
+                                     --sysconfdir=/etc           \
+                                     --localstatedir=/var        \
+                                     --libexecdir=/usr/lib       \
+                                     --disable-static            \
+                                     --enable-versioning=yes     \
+                                     --disable-debug             \
+                                     --with-tls=openssl          \
+                                     --with-cyrus-sasl           \
+                                     --without-systemd           \
+                                     --enable-dynamic            \
+                                     --enable-crypt              \
+                                     --enable-spasswd            \
+                                     --enable-slapd              \
+                                     --enable-modules            \
+                                     --enable-rlookups           \
+                                     --enable-backends=mod       \
+                                     --disable-sql               \
+                                     --disable-wt                \
+                                     --enable-overlays=mod",
+                         path: buildPath)
         else
-            runConfigureCommand(arguments:  "--prefix=/usr              \
-                                        --sysconfdir=/etc           \
-                                        --disable-static            \
-                                        --enable-dynamic            \
-                                        --enable-versioning=yes     \
-                                        --disable-debug             \
-                                        --disable-slapd",
-                            path:       buildPath)
+            runLocalTool(name: "Configure",
+                         arguments: "--prefix=/usr              \
+                                     --sysconfdir=/etc           \
+                                     --disable-static            \
+                                     --enable-dynamic            \
+                                     --enable-versioning=yes     \
+                                     --disable-debug             \
+                                     --disable-slapd",
+                         path: buildPath)
         end
     end
     

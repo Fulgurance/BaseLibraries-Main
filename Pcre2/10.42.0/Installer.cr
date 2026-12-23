@@ -3,17 +3,18 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr                          \
-                                    --docdir=/usr/share/doc/#{versionName}  \
-                                    --enable-unicode                        \
-                                    --enable-jit                            \
-                                    --enable-pcre2-16                       \
-                                    --enable-pcre2-32                       \
-                                    --enable-pcre2grep-libz                 \
-                                    --enable-pcre2grep-libbz2               \
-                                    --enable-pcre2test-libreadline          \
-                                    --disable-static",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr                          \
+                                 --docdir=/usr/share/doc/#{versionName}  \
+                                 --enable-unicode                        \
+                                 --enable-jit                            \
+                                 --enable-pcre2-16                       \
+                                 --enable-pcre2-32                       \
+                                 --enable-pcre2grep-libz                 \
+                                 --enable-pcre2grep-libbz2               \
+                                 --enable-pcre2test-libreadline          \
+                                 --disable-static",
+                     path: buildPath)
     end
 
     def build

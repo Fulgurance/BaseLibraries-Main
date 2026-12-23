@@ -11,3 +11,13 @@ WEBSITE
 DEPENDENCIES
     Component:C-Library
     @ProgrammingTools-Main:Gcc>=14.2.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: source/configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr
+    phases: Configure

@@ -10,3 +10,13 @@ WEBSITE
     https://github.com/libatasmart/libatasmart
 DEPENDENCIES
     @FileSystems-Main:Eudev>=3.2.10
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static
+    phases: Configure
