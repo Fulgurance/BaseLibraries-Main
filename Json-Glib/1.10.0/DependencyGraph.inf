@@ -1,5 +1,6 @@
 FORMATVERSION
     2
 BRANCHES
+@ProgrammingTools-Main:Meson	>=1.6.0	1.6.0,1.9.1	1.9.1,1.6.0	af8fb630a254863a1a060e6cb935aa2ecb10d17d6186ced786275e28f1ba204583dca0c3ec9698e1a5be70947b3434f97e0c1d31e74923bf11306dcd5539dbb2
 @BaseLibraries-Main:Glib	>=2.82.2	2.76.4,2.82.2,2.87.0	2.87.0,2.82.2	9793747ac79ffd7b1badde280f073f1a80f138f10ddec6bc923e1ce8e74df469551882386e19ec0f1dbf25f4da950c44dc072c5260a3963c5bba84e5fe61c26c
 @BaseLibraries-Main:Gobject-Introspection	>=1.76.1	1.76.1,1.82.0,1.86.0	1.86.0,1.82.0,1.76.1	460e429a7fa1bbb4b7aa4ca85df0361e81fc4a21a7ac64a10ca76829dc4fcd26cf710f6b236cdc7bb08ce22bf07fa6cbccdbf74cb992a328739158fb10bb4df2

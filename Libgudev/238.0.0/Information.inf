@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.gnome.org/GNOME/libgudev
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @BaseLibraries-Main:Glib>=2.76.4
     @FileSystems-Main:Eudev>=3.2.14
 OPTIONS
