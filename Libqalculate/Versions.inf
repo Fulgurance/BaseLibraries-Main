@@ -1,0 +1,11 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: 4
+    releases:
+        4.7.0
+
+    name: 5
+    releases:
+        5.3.0
+        5.8.1

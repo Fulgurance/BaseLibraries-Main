@@ -1,0 +1,13 @@
+NAME
+    Opencl-Icd-Loader
+VERSION
+    20250722
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Dispatches OpenCL calls to installed device drivers from multiple hardware vendors.
+WEBSITE
+    https://github.com/KhronosGroup/OpenCL-ICD-Loader
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @BaseLibraries-Main:Opencl-Headers>=20241024

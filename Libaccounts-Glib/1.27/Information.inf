@@ -1,0 +1,18 @@
+NAME
+    Libaccounts-Glib
+VERSION
+    1.27
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Manages online account settings and service access for applications built with GLib.
+WEBSITE
+    https://gitlab.com/accounts-sso/libaccounts-glib
+DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
+    @ProgrammingLanguages-Main:Llvm>=16.0.5
+    @ProgrammingLanguages-Main:Python[3.12]>=3.12.0
+    @ProgrammingLanguages-Main:Vala>=0.56.17
+    @BaseLibraries-Main:Glib>=2.76.4(Gobject-Introspection)
+    @PythonLibraries-Main:PyGobject>=3.50.0(Python-3.12)
+    @ProgrammingTools-Main:Setuptools>=0.0.0(Python-3.12)

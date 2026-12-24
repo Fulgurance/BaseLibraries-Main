@@ -1,0 +1,24 @@
+NAME
+    Libbytesize
+VERSION
+    2.9
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Parses byte quantities and formats storage sizes with decimal or binary unit prefixes.
+WEBSITE
+    https://github.com/storaged-project/libbytesize
+DEPENDENCIES
+    @BaseLibraries-Main:Pcre2>=10.42
+    @PythonLibraries-Main:Pygments>=2.16.1
+    @PythonLibraries-Main:Six>=1.16.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr
+    phases: Configure

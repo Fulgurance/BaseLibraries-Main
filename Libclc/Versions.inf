@@ -1,0 +1,10 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: 18
+    releases:
+        18.1.7
+
+    name: 21
+    releases:
+        21.1.5

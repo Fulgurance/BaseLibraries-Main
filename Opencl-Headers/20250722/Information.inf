@@ -1,0 +1,12 @@
+NAME
+    Opencl-Headers
+VERSION
+    20250722
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Defines the C types and function declarations required to compile OpenCL applications.
+WEBSITE
+    https://github.com/KhronosGroup/OpenCL-Headers
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.27.2

@@ -10,7 +10,7 @@ WEBSITE
     https://www.gnu.org/software/libtool/
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0(Pass2)
-    @ProgrammingTools-Main:Autoconf>=2.71.0
+    @ProgrammingTools-Main:Autoconf>=2.71
     @ProgrammingTools-Main:Automake>=1.16.5
 OPTIONS
     name: 32Bits

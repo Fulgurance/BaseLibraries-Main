@@ -9,4 +9,4 @@ DESCRIPTION
 WEBSITE
     https://gitlab.com/accounts-sso/signond
 DEPENDENCIES
-    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.0.0

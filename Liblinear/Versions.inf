@@ -1,0 +1,10 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: 248
+    releases:
+        248.0.0
+
+    name: 249
+    releases:
+        249.0.0

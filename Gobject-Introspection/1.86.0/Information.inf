@@ -10,7 +10,7 @@ WEBSITE
     https://gitlab.gnome.org/GNOME/gobject-introspection
 DEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
-    @ProgrammingLanguages-Main:Python>=3.13.0 ~ <3.14.0
+    @ProgrammingLanguages-Main:Python[3.13]>=3.13.0
     @BaseLibraries-Main:Glib>=2.76.4
     @ProgrammingTools-Main:Setuptools>=80.9.0(Python-3.13)
 ALLOWCODEPENDENCIES

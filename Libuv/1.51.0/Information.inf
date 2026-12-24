@@ -9,8 +9,8 @@ DESCRIPTION
 WEBSITE
     https://libuv.org/
 DEPENDENCIES
-    @ProgrammingTools-Main:Autoconf>=2.72.0
-    @ProgrammingTools-Main:Automake>=1.17.0
+    @ProgrammingTools-Main:Autoconf>=2.72
+    @ProgrammingTools-Main:Automake>=1.17
     @SecuritySoftwares-Main:Acl>=2.3.2
     @BaseLibraries-Main:Libtool>=2.5.3
 ALLOWEDLOCALTOOLS

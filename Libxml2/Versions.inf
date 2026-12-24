@@ -1,0 +1,9 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: Main
+    releases:
+        2.9.12
+        2.10.4
+        2.13.4
+        2.15.1

@@ -12,8 +12,8 @@ DEPENDENCIES
     @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
     @BaseLibraries-Main:Glib>=2.76.4
     @SecuritySoftwares-Main:Keyutils>=1.6.1
-    @BaseLibraries-Main:Libbytesize>=2.9.0
-    @BaseLibraries-Main:Libnvme>=1.5.0
+    @BaseLibraries-Main:Libbytesize>=2.9
+    @BaseLibraries-Main:Libnvme>=1.5
     @SecuritySoftwares-Main:Cryptsetup>=2.4.3
 OPTIONS
     name: Gobject-Introspection
@@ -29,7 +29,7 @@ OPTIONS
     name: Parted
     description: Enable parted support
     dependencies:
-        @Utilities-Main:Parted>=3.6.0
+        @Utilities-Main:Parted>=3.6
 
     name: Btrfs-Progs
     description: Enable btrfs-progs support

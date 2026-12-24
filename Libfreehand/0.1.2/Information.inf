@@ -12,7 +12,7 @@ DEPENDENCIES
     @BaseLibraries-Main:Boost>=1.83.0
     @Utilities-Main:Gperf>=3.1.0
     @BaseLibraries-Main:Icu>=73.2.0
-    @Utilities-Main:Lcms2>=2.14.0
+    @Utilities-Main:Lcms2>=2.14
     @BaseLibraries-Main:Librevenge>=0.0.5
 ALLOWEDLOCALTOOLS
     name: Configure

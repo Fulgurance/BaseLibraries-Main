@@ -1,0 +1,14 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: 73
+    releases:
+        73.2.0
+
+    name: 76
+    releases:
+        76.1.0
+
+    name: 78
+    releases:
+        78.1.0

@@ -1,0 +1,19 @@
+NAME
+    Libgudev
+VERSION
+    238
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Makes Linux device discovery and change notifications available to GLib applications.
+WEBSITE
+    https://gitlab.gnome.org/GNOME/libgudev
+DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
+    @BaseLibraries-Main:Glib>=2.76.4
+    @FileSystems-Main:Eudev>=3.2.14
+OPTIONS
+    name: Gobject-Introspection
+    description: Enable gobject-introspection support
+    dependencies:
+        @BaseLibraries-Main:Gobject-Introspection>=1.76.1

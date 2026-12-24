@@ -14,7 +14,7 @@ OPTIONS
     name: Pcre
     description: Enable pcre support
     dependencies:
-        @BaseLibraries-Main:Pcre>=8.45.0
+        @BaseLibraries-Main:Pcre>=8.45
 
     name: Libgcrypt
     description: Enable libgcrypt support

@@ -2,4 +2,4 @@ FORMATVERSION
     2
 BRANCHES
 @ProgrammingTools-Main:Cmake	>=3.27.2	3.27.2,3.30.5,4.1.2	4.1.2,3.30.5,3.27.2	b09ac7bbbf47a9d91d011c1d1dfce5bedeb890b99b45583ebde64bc30a7d6a9bb32eae65e1183a62c2d65a5b5753fbd162555f438d0c30945e6f91f7d3e54b3a
-@QtLibraries-Main:Qtwebsockets	>=6.0.0 ~ <7.0.0	5.15.16,5.15.18,6.10.0,6.7.3	6.10.0,6.7.3	65a7a0c3c25f4d7d2073d867accc2e488c3f4d0e92ebef665e03d5ce4112f05a52f7529768bcccc297305d52989292bec15217fc5a5f349d318e2d9e8cd5a36b
+@QtLibraries-Main:Qtwebsockets	[6]>=6.0.0	5.15.16,5.15.18,6.10.0,6.7.3	6.10.0,6.7.3	63bb3c1cee4a201b78f0306eaca0f62cdebce07a53257fb1de68b0352669c1a6f8b2e1802548cf8d9a9d10ac345dbcd094bd1dc06fbd3ebdb826a79ce07e9c55

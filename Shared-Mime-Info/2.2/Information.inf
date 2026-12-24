@@ -1,0 +1,19 @@
+NAME
+    Shared-Mime-Info
+VERSION
+    2.2
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Defines shared MIME types and file identification rules for desktop applications.
+WEBSITE
+    https://www.freedesktop.org/wiki/Software/shared-mime-info/
+DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
+    @BaseLibraries-Main:Glib>=2.76.4
+    @BaseLibraries-Main:Libxml2>=2.10.4
+OPTIONS
+    name: Xmlto
+    description: Enable xmlto support
+    dependencies:
+        @Xml-Main:Xmlto>=0.0.28

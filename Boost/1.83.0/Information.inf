@@ -10,7 +10,7 @@ WEBSITE
     https://github.com/boostorg/boost
 DEPENDENCIES
     @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
-    @Utilities-Main:Which>=2.21.0
+    @Utilities-Main:Which>=2.21
 ALLOWEDLOCALTOOLS
     name: Bootstrap
     type: Script

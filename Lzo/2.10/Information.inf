@@ -1,0 +1,22 @@
+NAME
+    Lzo
+VERSION
+    2.10
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Compresses data in memory with low overhead and fast decompression on small systems.
+WEBSITE
+    https://www.oberhumer.com/opensource/lzo/
+DEPENDENCIES
+    @SystemBase-Main:SystemBase>=0.2.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --enable-shared --disable-static --disable-doc
+    phases: Configure
