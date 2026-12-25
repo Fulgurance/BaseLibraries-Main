@@ -2,7 +2,12 @@ class Target < ISM::Software
 
     def prepare
         @buildDirectory = true
+
         super
+
+        replaceFileText(path: "#{sourcePath}/src/core/CLucene/document/DateTools.cpp",
+                        text: "#include \"DateTools.h\"",
+                        newText: "#include \"DateTools.h\"\n#include <ctime>")
     end
 
     def configure

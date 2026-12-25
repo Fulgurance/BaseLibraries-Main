@@ -15,7 +15,7 @@ OPTIONS
     name: Icu
     description: Enable icu support
     dependencies:
-        @NetworkingLibraries-Main:Icu>=73.2.0
+        @BaseLibraries-Main:Icu>=73.2.0
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

@@ -4,4 +4,6 @@ VERSIONS
     name: Main
     releases:
         1.3.290
+        vulkan-sdk-1.3.290.0
         1.4.328-r1
+        vulkan-sdk-1.4.328.1

@@ -4,7 +4,9 @@ VERSIONS
     name: 248
     releases:
         248.0.0
+        2.48
 
     name: 249
     releases:
         249.0.0
+        2.49

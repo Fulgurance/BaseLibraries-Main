@@ -12,4 +12,4 @@ DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @BaseLibraries-Main:Libxml2>=2.10.4
     @ProgrammingLanguages-Main:Llvm>=16.0.5
-    @BaseLibraries-Main:Spirv-Tools>=1.3.290
+    @BaseLibraries-Main:Spirv-Tools>=vulkan-sdk-1.3.290.0

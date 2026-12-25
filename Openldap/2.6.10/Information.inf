@@ -36,7 +36,7 @@ OPTIONS
     name: UnixOdbc
     description: Enable unixodbc support
     dependencies:
-        @NetworkingLibraries-Main:UnixOdbc>=2.3.12
+        @DatabaseLibraries-Main:UnixOdbc>=2.3.12
 
     name: Mariadb
     description: Enable mariadb support
