@@ -15,4 +15,4 @@ DEPENDENCIES
     @ProgrammingLanguages-Main:Vala>=0.56.17
     @BaseLibraries-Main:Glib>=2.76.4(Gobject-Introspection)
     @PythonLibraries-Main:PyGobject>=3.50.0(Python-3.12)
-    @ProgrammingTools-Main:Setuptools>=0.0.0(Python-3.12)
+    @ProgrammingTools-Main:Setuptools(Python-3.12)
