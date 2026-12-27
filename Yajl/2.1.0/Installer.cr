@@ -1,12 +1,5 @@
 class Target < ISM::Software
 
-    def extract
-        super
-
-        moveFile(   path: "#{workPath}/yajl-2.1.0",
-                    newPath: "#{workPath}/2.1.0")
-    end
-
     def configure
         super
 

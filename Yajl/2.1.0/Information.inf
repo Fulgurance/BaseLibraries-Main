@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/lloyd/yajl
 DEPENDENCIES
+    @ProgrammingTools-Main:Cmake
     @SystemBase-Main:SystemBase>=0.2.0
 ALLOWEDLOCALTOOLS
     name: Configure
