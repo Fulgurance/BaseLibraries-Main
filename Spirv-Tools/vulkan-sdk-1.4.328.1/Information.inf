@@ -12,7 +12,11 @@ DEPENDENCIES
     @BaseLibraries-Main:Spirv-Headers=vulkan-sdk-1.4.328.1
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+
     @BaseLibraries-Main:Spirv-Headers=vulkan-sdk-1.4.328.1
+
     @ProgrammingTools-Main:Binutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Ninja

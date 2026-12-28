@@ -12,11 +12,17 @@ DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0(Pass3)
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Autoconf
+
     @ProgrammingTools-Main:Automake
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 OPTIONS
     name: 32Bits
@@ -37,6 +43,7 @@ ALLOWEDLOCALTOOLS
     location: Source
     path: contrib/minizip/configure
     phases: Configure
+
     name: Configure
     type: Script
     location: Source
@@ -46,6 +53,7 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr
     phases: Configure
+
     tool: Minizip
     sequence: --prefix=/usr --enable-shared --disable-static
     phases: Configure

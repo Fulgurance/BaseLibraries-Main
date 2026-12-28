@@ -10,9 +10,11 @@ WEBSITE
     https://github.com/boostorg/boost
 DEPENDENCIES
     @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
+
     @Utilities-Main:Which>=2.21
 BUILDDEPENDENCIES
     @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
+
     @Utilities-Main:Which>=2.21
 ALLOWEDLOCALTOOLS
     name: Bootstrap
@@ -20,6 +22,7 @@ ALLOWEDLOCALTOOLS
     location: Source
     path: bootstrap.sh
     phases: Configure
+
     name: B2
     type: Binary
     location: Source
@@ -32,9 +35,11 @@ ALLOWEDARGUMENTS
     tool: Bootstrap
     sequence: --prefix=${stagedPath}usr --with-python="${python}"
     phases: Configure
+
     tool: B2
     sequence: stage -j${buildJobs} threading=multi link=shared
     phases: Build
+
     tool: B2
     sequence: install threading=multi link=shared
     phases: PrepareInstallation

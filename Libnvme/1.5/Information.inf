@@ -10,13 +10,19 @@ WEBSITE
     https://github.com/linux-nvme/libnvme
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+
     @Utilities-Main:Dbus>=1.14.8
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
+
     @SystemBase-Main:SystemBase>=0.2.0
+
     @Utilities-Main:Dbus>=1.14.8
+
     @ProgrammingTools-Main:Binutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Json-C

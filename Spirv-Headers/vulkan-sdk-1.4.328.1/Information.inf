@@ -10,6 +10,9 @@ WEBSITE
     https://github.com/KhronosGroup/SPIRV-Headers
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+
     @ProgrammingTools-Main:Binutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Ninja

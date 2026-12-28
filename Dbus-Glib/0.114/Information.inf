@@ -10,14 +10,21 @@ WEBSITE
     https://gitlab.freedesktop.org/dbus/dbus-glib
 DEPENDENCIES
     @Utilities-Main:Dbus>=1.12.20
+
     @BaseLibraries-Main:Glib>=2.68.4
 BUILDDEPENDENCIES
     @Utilities-Main:Dbus>=1.12.20
+
     @BaseLibraries-Main:Glib>=2.68.4
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
@@ -25,6 +32,7 @@ ALLOWEDLOCALTOOLS
     location: Source
     path: configure
     phases: Configure
+
     name: Autogen
     type: Script
     location: Source

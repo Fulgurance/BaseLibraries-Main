@@ -10,16 +10,25 @@ WEBSITE
     https://github.com/storaged-project/libbytesize
 DEPENDENCIES
     @BaseLibraries-Main:Pcre2>=10.42
+
     @PythonLibraries-Main:Pygments>=2.16.1
+
     @PythonLibraries-Main:Six>=1.16.0
 BUILDDEPENDENCIES
     @BaseLibraries-Main:Pcre2>=10.42
+
     @PythonLibraries-Main:Pygments>=2.16.1
+
     @PythonLibraries-Main:Six>=1.16.0
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

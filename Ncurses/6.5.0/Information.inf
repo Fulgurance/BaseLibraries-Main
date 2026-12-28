@@ -12,10 +12,15 @@ DEPENDENCIES
     Component:C-Library
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Binutils>=2.43.0
+
     @ProgrammingTools-Main:Gcc>=14.2.0
+
     Component:C-Library
+
     @Shells-Main:Bash
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Make
 OPTIONS
     name: 32Bits
@@ -44,6 +49,7 @@ ALLOWEDLOCALTOOLS
     location: Source
     path: configure
     phases: Prepare Configure
+
     name: ConfigGuess
     type: Script
     location: Source
@@ -66,6 +72,7 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --host=${targetTriplet} --build=${triplet} --mandir=/usr/share/man --with-manpage-format=normal --with-shared --without-normal --with-cxx-shared --without-debug --without-ada --disable-stripping --enable-widec
     phases: Configure
+
     tool: Configure
     sequence: --prefix=/usr --mandir=/usr/share/man --with-shared --without-debug --without-normal --with-cxx-shared --enable-pc-files --enable-widec --with-pkg-config-libdir=/usr/lib/pkgconfig
     phases: Configure

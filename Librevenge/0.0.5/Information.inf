@@ -12,10 +12,15 @@ DEPENDENCIES
     @BaseLibraries-Main:Cppunit>=1.15.1
 BUILDDEPENDENCIES
     @BaseLibraries-Main:Cppunit>=1.15.1
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

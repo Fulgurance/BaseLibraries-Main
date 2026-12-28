@@ -10,14 +10,21 @@ WEBSITE
     http://www.multiprecision.org/
 DEPENDENCIES
     @BaseLibraries-Main:Gmp>=6.3.0
+
     @BaseLibraries-Main:Mpfr>=4.2.0
 BUILDDEPENDENCIES
     @BaseLibraries-Main:Gmp>=6.3.0
+
     @BaseLibraries-Main:Mpfr>=4.2.0
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

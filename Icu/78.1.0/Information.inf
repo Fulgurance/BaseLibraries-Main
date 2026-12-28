@@ -12,10 +12,15 @@ DEPENDENCIES
     Component:C-Library
 BUILDDEPENDENCIES
     Component:C-Library
+
     @ProgrammingTools-Main:Gcc>=14.2.0
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

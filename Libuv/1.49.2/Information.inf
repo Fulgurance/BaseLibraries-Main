@@ -10,18 +10,29 @@ WEBSITE
     https://libuv.org/
 DEPENDENCIES
     @ProgrammingTools-Main:Autoconf>=2.72
+
     @ProgrammingTools-Main:Automake>=1.17
+
     @SecuritySoftwares-Main:Acl>=2.3.2
+
     @BaseLibraries-Main:Libtool>=2.5.3
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Autoconf>=2.72
+
     @ProgrammingTools-Main:Automake>=1.17
+
     @SecuritySoftwares-Main:Acl>=2.3.2
+
     @BaseLibraries-Main:Libtool>=2.5.3
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
@@ -29,6 +40,7 @@ ALLOWEDLOCALTOOLS
     location: Source
     path: configure
     phases: Configure
+
     name: Autogen
     type: Script
     location: Source

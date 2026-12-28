@@ -12,10 +12,15 @@ DEPENDENCIES
     @BaseLibraries-Main:Raptor>=2.0.16
 BUILDDEPENDENCIES
     @BaseLibraries-Main:Raptor>=2.0.16
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 OPTIONS
     name: Pcre

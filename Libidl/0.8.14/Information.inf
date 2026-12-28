@@ -12,12 +12,19 @@ DEPENDENCIES
     @BaseLibraries-Main:Glib>=2.76.4
 BUILDDEPENDENCIES
     @BaseLibraries-Main:Glib>=2.76.4
+
     @ProgrammingTools-Main:Autoconf
+
     @ProgrammingTools-Main:Automake
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

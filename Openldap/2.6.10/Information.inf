@@ -10,14 +10,21 @@ WEBSITE
     https://www.openldap.org/
 DEPENDENCIES
     @Utilities-Main:Groff>=1.23.0
+
     @SystemUsers-Main:Ldap>=0.1.0
 BUILDDEPENDENCIES
     @Utilities-Main:Groff>=1.23.0
+
     @ProgrammingTools-Main:Autoconf
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 OPTIONS
     name: Server
@@ -84,6 +91,7 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --libexecdir=/usr/lib --disable-static --enable-versioning=yes --disable-debug --with-tls=openssl --with-cyrus-sasl --without-systemd --enable-dynamic --enable-crypt --enable-spasswd --enable-slapd --enable-modules --enable-rlookups --enable-backends=mod --disable-sql --disable-wt --enable-overlays=mod
     phases: Configure
+
     tool: Configure
     sequence: --prefix=/usr --sysconfdir=/etc --disable-static --enable-dynamic --enable-versioning=yes --disable-debug --disable-slapd
     phases: Configure

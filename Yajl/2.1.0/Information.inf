@@ -10,14 +10,21 @@ WEBSITE
     https://github.com/lloyd/yajl
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake
+
     @SystemBase-Main:SystemBase>=0.2.0
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake
+
     @SystemBase-Main:SystemBase>=0.2.0
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
