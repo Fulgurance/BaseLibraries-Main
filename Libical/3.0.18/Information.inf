@@ -8,15 +8,24 @@ DESCRIPTION
     Parses and generates iCalendar events, recurrence rules and time zone information.
 WEBSITE
     https://github.com/libical/libical
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Gobject-Introspection
     description: Enable gobject-introspection support
     dependencies:
         @BaseLibraries-Main:Gobject-Introspection>=1.76.1
+    buildDependencies:
+        @BaseLibraries-Main:Gobject-Introspection>=1.76.1
 
     name: Vala
     description: Enable vala support
     dependencies:
+        @ProgrammingLanguages-Main:Vala>=0.56.11
+    buildDependencies:
         @ProgrammingLanguages-Main:Vala>=0.56.11

@@ -8,10 +8,17 @@ DESCRIPTION
     Indexes text and searches document collections using a C++ implementation of Lucene.
 WEBSITE
     https://clucene.sourceforge.net/
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Boost
     description: Enable boost support
     dependencies:
+        @BaseLibraries-Main:Boost>=1.83.0
+    buildDependencies:
         @BaseLibraries-Main:Boost>=1.83.0

@@ -8,5 +8,10 @@ DESCRIPTION
     Converts and validates UTF-8 text using portable C++ iterators and algorithms.
 WEBSITE
     https://github.com/nemtrif/utfcpp
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

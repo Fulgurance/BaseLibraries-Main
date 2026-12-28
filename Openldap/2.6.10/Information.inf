@@ -11,6 +11,14 @@ WEBSITE
 DEPENDENCIES
     @Utilities-Main:Groff>=1.23.0
     @SystemUsers-Main:Ldap>=0.1.0
+BUILDDEPENDENCIES
+    @Utilities-Main:Groff>=1.23.0
+    @ProgrammingTools-Main:Autoconf
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Server
     description: Enable server support
@@ -22,35 +30,49 @@ OPTIONS
     description: Enable cyrus-sasl support
     dependencies:
         @NetworkingLibraries-Main:Cyrus-Sasl>=2.1.28
+    buildDependencies:
+        @NetworkingLibraries-Main:Cyrus-Sasl>=2.1.28
 
     name: Gnutls
     description: Enable gnutls support
     dependencies:
+        @SecurityLibraries-Main:Gnutls>=3.8.1
+    buildDependencies:
         @SecurityLibraries-Main:Gnutls>=3.8.1
 
     name: Pth
     description: Enable pth support
     dependencies:
         @BaseLibraries-Main:Pth>=2.0.7
+    buildDependencies:
+        @BaseLibraries-Main:Pth>=2.0.7
 
     name: UnixOdbc
     description: Enable unixodbc support
     dependencies:
+        @DatabaseLibraries-Main:UnixOdbc>=2.3.12
+    buildDependencies:
         @DatabaseLibraries-Main:UnixOdbc>=2.3.12
 
     name: Mariadb
     description: Enable mariadb support
     dependencies:
         @DatabaseLibraries-Main:Mariadb>=10.11.4
+    buildDependencies:
+        @DatabaseLibraries-Main:Mariadb>=10.11.4
 
     name: Postgresql
     description: Enable postgresql support
     dependencies:
         @DatabaseLibraries-Main:Postgresql>=15.4.0
+    buildDependencies:
+        @DatabaseLibraries-Main:Postgresql>=15.4.0
 
     name: BerkeleyDb
     description: Enable berkeleydb support
     dependencies:
+        @DatabaseLibraries-Main:BerkeleyDb>=5.3.28
+    buildDependencies:
         @DatabaseLibraries-Main:BerkeleyDb>=5.3.28
 ALLOWEDLOCALTOOLS
     name: Configure

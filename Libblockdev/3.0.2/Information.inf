@@ -15,25 +15,45 @@ DEPENDENCIES
     @BaseLibraries-Main:Libbytesize>=2.9
     @BaseLibraries-Main:Libnvme>=1.5
     @SecuritySoftwares-Main:Cryptsetup>=2.4.3
+BUILDDEPENDENCIES
+    @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
+    @BaseLibraries-Main:Glib>=2.76.4
+    @SecuritySoftwares-Main:Keyutils>=1.6.1
+    @BaseLibraries-Main:Libbytesize>=2.9
+    @BaseLibraries-Main:Libnvme>=1.5
+    @SecuritySoftwares-Main:Cryptsetup>=2.4.3
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Gobject-Introspection
     description: Enable gobject-introspection support
     dependencies:
+        @BaseLibraries-Main:Gobject-Introspection>=1.76.1
+    buildDependencies:
         @BaseLibraries-Main:Gobject-Introspection>=1.76.1
 
     name: Volume-Key
     description: Enable volume-key support
     dependencies:
         @SecurityLibraries-Main:Volume-Key>=0.3.12
+    buildDependencies:
+        @SecurityLibraries-Main:Volume-Key>=0.3.12
 
     name: Parted
     description: Enable parted support
     dependencies:
         @Utilities-Main:Parted>=3.6
+    buildDependencies:
+        @Utilities-Main:Parted>=3.6
 
     name: Btrfs-Progs
     description: Enable btrfs-progs support
     dependencies:
+        @FileSystems-Main:Btrfs-Progs>=5.13.1
+    buildDependencies:
         @FileSystems-Main:Btrfs-Progs>=5.13.1
 ALLOWEDLOCALTOOLS
     name: Configure

@@ -10,3 +10,5 @@ WEBSITE
     https://troydhanson.github.io/uthash/
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+BUILDDEPENDENCIES
+    @SystemBase-Main:SystemBase>=0.2.0

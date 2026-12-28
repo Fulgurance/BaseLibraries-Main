@@ -10,6 +10,15 @@ WEBSITE
     https://gitlab.freedesktop.org/libbsd/libbsd
 DEPENDENCIES
     @SecurityLibraries-Main:Libmd>=1.1.0
+BUILDDEPENDENCIES
+    @SecurityLibraries-Main:Libmd>=1.1.0
+    @ProgrammingTools-Main:Autoconf
+    @ProgrammingTools-Main:Automake
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

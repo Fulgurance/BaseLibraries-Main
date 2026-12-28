@@ -10,15 +10,26 @@ WEBSITE
     https://github.com/dajobe/rasqal/
 DEPENDENCIES
     @BaseLibraries-Main:Raptor>=2.0.16
+BUILDDEPENDENCIES
+    @BaseLibraries-Main:Raptor>=2.0.16
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Pcre
     description: Enable pcre support
     dependencies:
         @BaseLibraries-Main:Pcre>=8.45
+    buildDependencies:
+        @BaseLibraries-Main:Pcre>=8.45
 
     name: Libgcrypt
     description: Enable libgcrypt support
     dependencies:
+        @SecurityLibraries-Main:Libgcrypt>=1.10.2
+    buildDependencies:
         @SecurityLibraries-Main:Libgcrypt>=1.10.2
 ALLOWEDLOCALTOOLS
     name: Configure

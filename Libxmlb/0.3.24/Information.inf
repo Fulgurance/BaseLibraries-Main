@@ -8,5 +8,8 @@ DESCRIPTION
     Compiles XML into an indexed binary representation for efficient repeated queries.
 WEBSITE
     https://github.com/hughsie/libxmlb
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja

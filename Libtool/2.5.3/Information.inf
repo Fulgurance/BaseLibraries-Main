@@ -12,6 +12,14 @@ DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0(Pass2)
     @ProgrammingTools-Main:Autoconf>=2.71
     @ProgrammingTools-Main:Automake>=1.16.5
+BUILDDEPENDENCIES
+    @ProgrammingTools-Main:Autoconf>=2.71
+    @ProgrammingTools-Main:Automake>=1.16.5
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: 32Bits
     description: Enable 32 bits support

@@ -10,11 +10,20 @@ WEBSITE
     https://github.com/PCRE2Project/pcre2
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+BUILDDEPENDENCIES
+    @SystemBase-Main:SystemBase>=0.2.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Bzip2
     description: Enable bzip2 support
     active: true
     dependencies:
+        @Archivers-Main:Bzip2>=1.0.8
+    buildDependencies:
         @Archivers-Main:Bzip2>=1.0.8
 ALLOWEDLOCALTOOLS
     name: Configure

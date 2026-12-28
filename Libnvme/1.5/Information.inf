@@ -9,21 +9,33 @@ DESCRIPTION
 WEBSITE
     https://github.com/linux-nvme/libnvme
 DEPENDENCIES
+    @SystemBase-Main:SystemBase>=0.2.0
+    @Utilities-Main:Dbus>=1.14.8
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @SystemBase-Main:SystemBase>=0.2.0
     @Utilities-Main:Dbus>=1.14.8
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Json-C
     description: Enable json-c support
     dependencies:
+        @BaseLibraries-Main:Json-C>=0.17.0
+    buildDependencies:
         @BaseLibraries-Main:Json-C>=0.17.0
 
     name: Keyutils
     description: Enable keyutils support
     dependencies:
         @SecuritySoftwares-Main:Keyutils>=1.6.1
+    buildDependencies:
+        @SecuritySoftwares-Main:Keyutils>=1.6.1
 
     name: Swig
     description: Enable swig support
     dependencies:
+        @ProgrammingTools-Main:Swig>=4.1.1
+    buildDependencies:
         @ProgrammingTools-Main:Swig>=4.1.1

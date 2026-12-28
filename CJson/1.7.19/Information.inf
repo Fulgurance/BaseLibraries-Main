@@ -8,5 +8,10 @@ DESCRIPTION
     Parses and generates JSON documents through a compact interface for C applications.
 WEBSITE
     https://github.com/DaveGamble/cJSON
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

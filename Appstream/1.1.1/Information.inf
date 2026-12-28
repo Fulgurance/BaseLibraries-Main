@@ -9,13 +9,23 @@ DESCRIPTION
 WEBSITE
     https://github.com/ximion/appstream
 DEPENDENCIES
+    @BaseLibraries-Main:Libfyaml>=0.9
+    @BaseLibraries-Main:Libxmlb>=0.3.24
+    @Utilities-Main:Snowball>=3.0.1
+    @Xml-Main:Itstool>=2.0.7
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @BaseLibraries-Main:Libfyaml>=0.9
     @BaseLibraries-Main:Libxmlb>=0.3.24
     @Utilities-Main:Snowball>=3.0.1
     @Xml-Main:Itstool>=2.0.7
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Gobject-Introspection
     description: Enable gobject-introspection
     dependencies:
+        @BaseLibraries-Main:Gobject-Introspection>=1.76.1
+    buildDependencies:
         @BaseLibraries-Main:Gobject-Introspection>=1.76.1

@@ -8,7 +8,10 @@ DESCRIPTION
     Adds GNU-style command-line option parsing to systems whose C library lacks argp.
 WEBSITE
     https://github.com/ericonr/argp-standalone
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 PROVIDES
     name: Argp

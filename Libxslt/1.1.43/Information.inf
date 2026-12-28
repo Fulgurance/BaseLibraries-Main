@@ -11,15 +11,27 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
     @BaseLibraries-Main:Libxml2>=2.10.4
+BUILDDEPENDENCIES
+    @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
+    @BaseLibraries-Main:Libxml2>=2.10.4
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Docbook-Xml
     description: Enable docbook-xml support
     dependencies:
         @Xml-Main:Docbook-Xml>=4.5.0
+    buildDependencies:
+        @Xml-Main:Docbook-Xml>=4.5.0
 
     name: Docbook-Xsl-Nons
     description: Enable docbook-xsl-nons support
     dependencies:
+        @Xml-Main:Docbook-Xsl-Nons>=1.79.2
+    buildDependencies:
         @Xml-Main:Docbook-Xsl-Nons>=1.79.2
 ALLOWEDLOCALTOOLS
     name: Configure

@@ -8,5 +8,8 @@ DESCRIPTION
     Extends C++ with reusable containers, string utilities and time handling routines.
 WEBSITE
     https://github.com/abseil/abseil-cpp
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

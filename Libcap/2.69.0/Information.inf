@@ -10,6 +10,12 @@ WEBSITE
     https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0(Pass2)
+BUILDDEPENDENCIES
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: 32Bits
     description: Enable 32 bits support
@@ -24,4 +30,6 @@ OPTIONS
     name: Linux-Pam
     description: Enable linux-pam support
     dependencies:
+        @SecuritySoftwares-Main:Linux-Pam>=1.5.3
+    buildDependencies:
         @SecuritySoftwares-Main:Linux-Pam>=1.5.3

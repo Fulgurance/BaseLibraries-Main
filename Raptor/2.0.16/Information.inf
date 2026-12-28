@@ -11,10 +11,20 @@ WEBSITE
 DEPENDENCIES
     @NetworkingLibraries-Main:Curl>=8.2.1
     @BaseLibraries-Main:Libxslt>=1.1.38
+BUILDDEPENDENCIES
+    @NetworkingLibraries-Main:Curl>=8.2.1
+    @BaseLibraries-Main:Libxslt>=1.1.38
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Icu
     description: Enable icu support
     dependencies:
+        @BaseLibraries-Main:Icu>=73.2.0
+    buildDependencies:
         @BaseLibraries-Main:Icu>=73.2.0
 ALLOWEDLOCALTOOLS
     name: Configure

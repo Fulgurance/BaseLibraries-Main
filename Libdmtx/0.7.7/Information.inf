@@ -9,8 +9,16 @@ DESCRIPTION
 WEBSITE
     https://github.com/dmtx/libdmtx
 DEPENDENCIES
+    @BaseLibraries-Main:Libtool>=2.5.3
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Autoconf>=2.72
     @BaseLibraries-Main:Libtool>=2.5.3
+    @ProgrammingTools-Main:Automake
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

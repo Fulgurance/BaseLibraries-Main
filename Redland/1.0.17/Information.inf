@@ -10,30 +10,47 @@ WEBSITE
     https://librdf.org/
 DEPENDENCIES
     @BaseLibraries-Main:Rasqal>=0.9.33
+BUILDDEPENDENCIES
+    @BaseLibraries-Main:Rasqal>=0.9.33
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: BerkeleyDb
     description: Enable berkeleydb support
     dependencies:
+        @DatabaseLibraries-Main:BerkeleyDb>=5.3.28
+    buildDependencies:
         @DatabaseLibraries-Main:BerkeleyDb>=5.3.28
 
     name: Libiodbc
     description: Enable libiodbc support
     dependencies:
         @DatabaseLibraries-Main:Libiodbc>=3.52.15
+    buildDependencies:
+        @DatabaseLibraries-Main:Libiodbc>=3.52.15
 
     name: Sqlite
     description: Enable sqlite support
     dependencies:
+        @DatabaseLibraries-Main:Sqlite>=3.42.0
+    buildDependencies:
         @DatabaseLibraries-Main:Sqlite>=3.42.0
 
     name: Mariadb
     description: Enable mariadb support
     dependencies:
         @DatabaseLibraries-Main:Mariadb>=10.11.4
+    buildDependencies:
+        @DatabaseLibraries-Main:Mariadb>=10.11.4
 
     name: Postgresql
     description: Enable postgresql support
     dependencies:
+        @DatabaseLibraries-Main:Postgresql>=15.4.0
+    buildDependencies:
         @DatabaseLibraries-Main:Postgresql>=15.4.0
 ALLOWEDLOCALTOOLS
     name: Configure

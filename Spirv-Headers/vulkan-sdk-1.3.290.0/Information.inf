@@ -8,5 +8,8 @@ DESCRIPTION
     Defines SPIR-V instructions and enumerations for graphics and compute toolchains.
 WEBSITE
     https://github.com/KhronosGroup/SPIRV-Headers
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja

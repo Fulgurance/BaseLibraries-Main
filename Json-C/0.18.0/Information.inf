@@ -8,5 +8,10 @@ DESCRIPTION
     Represents JSON values as C objects and converts between objects and text streams.
 WEBSITE
     https://github.com/json-c/json-c
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
