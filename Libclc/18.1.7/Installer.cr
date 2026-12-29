@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -12,7 +7,7 @@ class Target < ISM::Software
                                     -DCMAKE_BUILD_TYPE=Release                                                          \
                                     -DLLVM_SPIRV=/usr                                                                   \
                                     -DLIBCLC_TARGETS_TO_BUILD=\"nvptx--,nvptx64--,nvptx--nvidiacl,nvptx64--nvidiacl,spirv-mesa3d-,spirv64-mesa3d-\"   \
-                                    -G Ninja ..",
+                                    -G Ninja #{sourcePath}",
                         path:       buildPath)
     end
 

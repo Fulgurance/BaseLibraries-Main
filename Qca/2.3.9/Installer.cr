@@ -1,11 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        @buildDirectoryNames["MainBuild5"] = "mainBuild5"
-        super
-    end
-    
     def configure
         super
 
@@ -14,7 +8,7 @@ class Target < ISM::Software
                                         -DCMAKE_BUILD_TYPE=Release                 \
                                         -DQT6=OFF                                  \
                                         -DQCA_MAN_INSTALL_DIR=/usr/share/man       \
-                                        ..",
+                                        #{sourcePath}",
                             path:       buildPath(entry: "MainBuild5"))
         end
 
@@ -22,7 +16,7 @@ class Target < ISM::Software
                                     -DCMAKE_BUILD_TYPE=Release                 \
                                     -DQT6=ON                                   \
                                     -DQCA_MAN_INSTALL_DIR=/usr/share/man       \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
     

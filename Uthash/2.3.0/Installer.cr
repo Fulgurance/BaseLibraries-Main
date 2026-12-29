@@ -5,7 +5,7 @@ class Target < ISM::Software
 
         createDirectory(path: "#{stagedPath}/usr/include")
 
-        copyFile(   path: "#{buildPath}/include/*",
+        copyFile(   path: "#{inSourceBuildPath}/include/*",
                     targetPath: "#{stagedPath}/usr/include/")
     end
 

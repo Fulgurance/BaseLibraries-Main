@@ -1,16 +1,11 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-    
     def configure
         super
 
         runQmakeCommand(arguments:  "PREFIX=/usr    \
                                     LIBDIR=/usr/lib \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
     

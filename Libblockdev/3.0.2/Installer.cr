@@ -13,20 +13,20 @@ class Target < ISM::Software
                                  #{option(name: "Parted") ? "--with-lvm_dbus" : "--without-lvm_dbus"}  \
                                  --without-nvdimm                                                \
                                  #{option(name: "Parted") ? "--with-tools" : "--without-tools"}",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
 
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end

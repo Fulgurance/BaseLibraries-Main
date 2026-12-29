@@ -5,14 +5,14 @@ class Target < ISM::Software
 
         runLocalTool(name: "Configure",
                      arguments: "-p #{stagedPath}usr",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end

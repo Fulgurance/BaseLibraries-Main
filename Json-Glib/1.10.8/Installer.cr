@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -13,7 +8,7 @@ class Target < ISM::Software
                                     --buildtype=release                                                         \
                                     -Dintrospection=#{option(name: "Gobject-Introspection") ? "enabled" : "disabled"} \
                                     -Dgtk_doc=disabled                                                          \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

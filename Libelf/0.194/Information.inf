@@ -12,17 +12,11 @@ DEPENDENCIES
     @BaseLibraries-Main:Zlib>=1.2.13
 BUILDDEPENDENCIES
     @BaseLibraries-Main:Zlib>=1.2.13
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
-
     C-Library = Musl ?
         Implementation:Argp
         Implementation:Fts
@@ -47,3 +41,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --disable-debuginfod --enable-libdebuginfod=dummy
     phases: Configure
+PROVIDES
+    name: ElfLibrary

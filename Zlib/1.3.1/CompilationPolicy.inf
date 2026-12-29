@@ -3,12 +3,12 @@ FORMATVERSION
 ARCHITECTURE
     x86_64
 INSTALLER
-    8da681dfea4856f85803137f4b85fb303c45e19c44f11dd91b97e68b178fa20e1bcae7c279ff82200f6243793023331eca41bb51728b3ee5670b06594c43bf8c
+    dfc98d57f788b92e594d47daef9306c4b7e765dd0b0ca16d33aa66487556933138887c091fde2bae9d682a08a87993a71deac7525a869ba19925132701d2fbb1
 PASSES
     Normal
 PREPARE
 CONFIGURE
-    command: Autoreconf-Minizip
+    command: Autoreconf
     option: Minizip
     passes: Normal
     calls:
@@ -304,7 +304,7 @@ BUILD
     mprotect:
         protections: PROT_NONE PROT_READ PROT_WRITE PROT_EXEC
 
-    command: Make-Minizip
+    command: Make.2
     option: Minizip
     passes: Normal
     calls:
@@ -439,7 +439,7 @@ PREPAREINSTALLATION
     mprotect:
         protections: PROT_NONE PROT_READ PROT_WRITE PROT_EXEC
 
-    command: Make-Minizip
+    command: Make.2
     option: Minizip
     passes: Normal
     calls:

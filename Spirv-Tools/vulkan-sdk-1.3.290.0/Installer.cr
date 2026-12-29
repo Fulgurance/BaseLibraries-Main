@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -14,7 +9,7 @@ class Target < ISM::Software
                                     -DBUILD_SHARED_LIBS=ON          \
                                     -DSPIRV_TOOLS_BUILD_STATIC=OFF  \
                                     -DSPIRV-Headers_SOURCE_DIR=/usr \
-                                    -G Ninja ..",
+                                    -G Ninja #{sourcePath}",
                         path:       buildPath)
     end
 

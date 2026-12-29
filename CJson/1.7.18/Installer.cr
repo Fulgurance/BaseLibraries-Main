@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -12,7 +7,7 @@ class Target < ISM::Software
                                     -DCMAKE_BUILD_TYPE=Release      \
                                     -DENABLE_CJSON_UTILS=On         \
                                     -DCMAKE_INSTALL_LIBDIR=lib      \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

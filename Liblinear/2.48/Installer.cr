@@ -4,7 +4,7 @@ class Target < ISM::Software
         super
 
         runMakeCommand( arguments:  "lib",
-                    path: buildPath)
+                    path: inSourceBuildPath)
     end
     
     def prepareInstallation
@@ -13,9 +13,9 @@ class Target < ISM::Software
         createDirectory(path: "#{stagedPath}/usr/include")
         createDirectory(path: "#{stagedPath}/usr/lib")
 
-        copyFile(   path: "#{buildPath}/linear.h",
+        copyFile(   path: "#{inSourceBuildPath}/linear.h",
                     targetPath: "#{stagedPath}/usr/include/linear.h")
-        copyFile(   path: "#{buildPath}/liblinear.so.6",
+        copyFile(   path: "#{inSourceBuildPath}/liblinear.so.6",
                     targetPath: "#{stagedPath}/usr/lib/liblinear.so.6")
 
         createSymlink(   target: "liblinear.so.6",

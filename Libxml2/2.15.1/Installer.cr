@@ -11,20 +11,20 @@ class Target < ISM::Software
                                  --with-python=\"#{get(variable: "PYTHON")}\"                      \
                                  #{option(name: "Icu") ? "--with-icu" : "--without-icu"}   \
                                  --disable-doc",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
     
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
     
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end

@@ -6,7 +6,7 @@ class Target < ISM::Software
         runLocalTool(name: "Bootstrap",
                      arguments: "--prefix=#{stagedPath}usr \
                                  --with-python=\"#{get(variable: "PYTHON")}\"",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def build
@@ -14,7 +14,7 @@ class Target < ISM::Software
 
         runLocalTool(name: "B2",
                      arguments: "stage -j#{buildJobs} threading=multi link=shared",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def prepareInstallation
@@ -22,7 +22,7 @@ class Target < ISM::Software
 
         runLocalTool(name: "B2",
                      arguments: "install threading=multi link=shared",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
 end

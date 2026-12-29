@@ -7,24 +7,24 @@ class Target < ISM::Software
                      arguments: "--prefix=/usr          \
                                  --disable-debuginfod    \
                                  --enable-libdebuginfod=dummy",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
 
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "-C libelf DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
 
         createDirectory(path: "#{stagedPath}usr/lib/pkgconfig")
 
-        copyFile(   path: "#{buildPath}config/libelf.pc",
+        copyFile(   path: "#{inSourceBuildPath}/config/libelf.pc",
                     targetPath: "#{stagedPath}usr/lib/pkgconfig/libelf.pc")
 
         deleteFile(path: "#{stagedPath}usr/lib/libelf.a")

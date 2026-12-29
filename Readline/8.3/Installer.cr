@@ -8,21 +8,21 @@ class Target < ISM::Software
                                  --disable-static                        \
                                  --with-curses                           \
                                  --disable-doc",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def build
         super
 
         runMakeCommand( arguments:  "SHLIB_LIBS=\"-lncursesw\"",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "SHLIB_LIBS=\"-lncursesw\" DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end

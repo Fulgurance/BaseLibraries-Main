@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -13,7 +8,7 @@ class Target < ISM::Software
                                     -DBUILD_TESTING=OFF                 \
                                     -DQCORO_BUILD_EXAMPLES=OFF          \
                                     -DBUILD_SHARED_LIBS=ON              \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

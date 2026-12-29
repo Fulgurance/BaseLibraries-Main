@@ -1,7 +1,6 @@
 class Target < ISM::Software
 
     def prepare
-        @buildDirectory = true
 
         super
 
@@ -15,7 +14,7 @@ class Target < ISM::Software
 
         runCmakeCommand(arguments:  "-DCMAKE_INSTALL_PREFIX=/usr    \
                                     -DBUILD_CONTRIBS_LIB=ON         \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

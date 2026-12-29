@@ -12,27 +12,17 @@ DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
 BUILDDEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_SYSFS
-
     CONFIG_USB_SUPPORT
-
     CONFIG_USB
-
     CONFIG_USB_XHCI_HCD
-
     CONFIG_USB_EHCI_HCD
-
     CONFIG_USB_OHCI_HCD
 ALLOWEDLOCALTOOLS
     name: Configure

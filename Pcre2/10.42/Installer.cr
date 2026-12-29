@@ -14,20 +14,20 @@ class Target < ISM::Software
                                  --enable-pcre2grep-libbz2               \
                                  --enable-pcre2test-libreadline          \
                                  --disable-static",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
     
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end

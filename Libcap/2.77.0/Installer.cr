@@ -4,14 +4,14 @@ class Target < ISM::Software
         super
 
         runMakeCommand( arguments:  "prefix=/usr lib=lib",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "prefix=#{stagedPath}usr lib=lib install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end

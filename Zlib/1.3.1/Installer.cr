@@ -1,41 +1,32 @@
 class Target < ISM::Software
 
-    def prepare
-        if option(name: "Minizip")
-            @buildDirectory = true
-            @buildDirectoryNames["Minizip"] = "contrib/minizip/"
-        end
-
-        super
-    end
-
     def configure
         super
 
         runLocalTool(name: "Configure",
                      arguments: "--prefix=/usr",
-                     path: buildPath)
+                     path: inSourceBuildPath)
 
         if option(name: "Minizip")
             runAutoreconfCommand(   arguments:  "-fiv",
-                                    path:       buildPath(entry: "Minizip"))
+                                    path:       "#{inSourceBuildPath}/contrib/minizip")
 
             runLocalTool(name: "Minizip",
                          arguments: "--prefix=/usr  \
                                      --enable-shared \
                                      --disable-static",
-                         path: buildPath(entry: "Minizip"))
+                         path: "#{inSourceBuildPath}/contrib/minizip")
         end
     end
 
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
 
         if option(name: "Minizip")
-            runMakeCommand(arguments: "zlib_top_builddir=\"#{buildPath}\"",
-                       path: buildPath(entry: "Minizip"))
+            runMakeCommand(arguments: "zlib_top_builddir=\"#{inSourceBuildPath}\"",
+                       path: "#{inSourceBuildPath}/contrib/minizip")
         end
     end
 
@@ -43,13 +34,13 @@ class Target < ISM::Software
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
 
         deleteFile(path: "#{stagedPath}/usr/lib/libz.a")
 
         if option(name: "Minizip")
             runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                        path:       buildPath(entry: "Minizip"))
+                        path:       "#{inSourceBuildPath}/contrib/minizip")
         end
     end
 

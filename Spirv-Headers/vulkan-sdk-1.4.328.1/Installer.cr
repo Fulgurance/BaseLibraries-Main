@@ -1,15 +1,10 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
         runCmakeCommand(arguments:  "-DCMAKE_INSTALL_PREFIX=/usr    \
-                                    -G Ninja ..",
+                                    -G Ninja #{sourcePath}",
                         path:       buildPath)
     end
 

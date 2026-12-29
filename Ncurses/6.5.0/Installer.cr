@@ -2,7 +2,6 @@ class Target < ISM::Software
     
     def prepare
         if option(name: "Pass1")
-            @buildDirectory = true
             super
 
             runLocalTool(name: "Configure",
@@ -35,7 +34,7 @@ class Target < ISM::Software
                                      --without-ada                                                   \
                                      --disable-stripping                                             \
                                      --enable-widec",
-                         path: buildPath,
+                         path: (option(name: "Pass1") ? buildPath : inSourceBuildPath),
                          environment: {"CFLAGS" => "-std=gnu17"})
         else
             runLocalTool(name: "Configure",
@@ -48,7 +47,7 @@ class Target < ISM::Software
                                      --enable-pc-files       \
                                      --enable-widec          \
                                      --with-pkg-config-libdir=/usr/lib/pkgconfig",
-                         path: buildPath,
+                         path: (option(name: "Pass1") ? buildPath : inSourceBuildPath),
                          environment: {"CFLAGS" => "-std=gnu17"})
         end
     end
@@ -56,14 +55,14 @@ class Target < ISM::Software
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: (option(name: "Pass1") ? buildPath : inSourceBuildPath))
     end
     
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       (option(name: "Pass1") ? buildPath : inSourceBuildPath))
 
         if option(name: "Pass1")
             writeFile( path: "#{stagedPath}usr/lib/libncurses.so",

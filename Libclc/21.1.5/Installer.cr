@@ -1,17 +1,12 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
         runCmakeCommand(arguments:  "-DCMAKE_INSTALL_PREFIX=/usr                                                        \
                                     -DCMAKE_BUILD_TYPE=Release                                                          \
                                     -DLIBCLC_TARGETS_TO_BUILD=\"nvptx--;nvptx64--;nvptx--nvidiacl;nvptx64--nvidiacl;spirv-mesa3d-;spirv64-mesa3d-\"   \
-                                    -G Ninja ..",
+                                    -G Ninja #{sourcePath}",
                         path:       buildPath)
     end
 

@@ -10,9 +10,6 @@ WEBSITE
     https://github.com/abseil/abseil-cpp
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-
     @ProgrammingTools-Main:Binutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make

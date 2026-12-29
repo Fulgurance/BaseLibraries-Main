@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -13,7 +8,7 @@ class Target < ISM::Software
                                         -DBUILD_SHARED_LIBS=ON                          \
                                         -DCMAKE_SKIP_INSTALL_RPATH=ON                   \
                                         -DLLVM_EXTERNAL_SPIRV_HEADERS_SOURCE_DIR=/usr   \
-                                        -G Ninja ..",
+                                        -G Ninja #{sourcePath}",
                         path:           buildPath)
     end
 

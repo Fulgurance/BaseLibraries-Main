@@ -12,19 +12,12 @@ DEPENDENCIES
     @BaseLibraries-Main:Libsass>=3.6.5
 BUILDDEPENDENCIES
     @BaseLibraries-Main:Libsass>=3.6.5
-
     @ProgrammingTools-Main:Autoconf
-
     @ProgrammingTools-Main:Automake
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

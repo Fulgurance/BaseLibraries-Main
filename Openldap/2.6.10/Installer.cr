@@ -3,7 +3,7 @@ class Target < ISM::Software
     def prepare
         super
 
-        runAutoconfCommand(path: buildPath)
+        runAutoconfCommand(path: sourcePath)
     end
 
     def configure
@@ -31,7 +31,7 @@ class Target < ISM::Software
                                      --disable-sql               \
                                      --disable-wt                \
                                      --enable-overlays=mod",
-                         path: buildPath)
+                         path: inSourceBuildPath)
         else
             runLocalTool(name: "Configure",
                          arguments: "--prefix=/usr              \
@@ -41,7 +41,7 @@ class Target < ISM::Software
                                      --enable-versioning=yes     \
                                      --disable-debug             \
                                      --disable-slapd",
-                         path: buildPath)
+                         path: inSourceBuildPath)
         end
     end
     
@@ -49,17 +49,17 @@ class Target < ISM::Software
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} depend",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath}",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
     
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
 
         if option(name: "Server")
             createDirectory(path: "#{stagedPath}/var/lib/openldap")

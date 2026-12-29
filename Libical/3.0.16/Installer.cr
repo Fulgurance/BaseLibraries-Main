@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -16,7 +11,7 @@ class Target < ISM::Software
                                     -DICAL_GLIB=false               \
                                     -DICAL_GLIB_VAPI=false          \
                                     -DENABLE_GTK_DOC=false          \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

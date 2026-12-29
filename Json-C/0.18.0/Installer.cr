@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -12,7 +7,7 @@ class Target < ISM::Software
                                     -DCMAKE_BUILD_TYPE=Release          \
                                     -DBUILD_STATIC_LIBS=OFF             \
                                     -DCMAKE_POLICY_VERSION_MINIMUM=3.5  \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

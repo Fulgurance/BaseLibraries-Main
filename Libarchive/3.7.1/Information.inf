@@ -10,17 +10,14 @@ WEBSITE
     https://github.com/libarchive/libarchive
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+    @Archivers-Main:Zstd
 BUILDDEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
-
+    @Archivers-Main:Zstd
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
@@ -32,3 +29,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --disable-static
     phases: Configure
+PROVIDES
+    name: WorkspaceInventory

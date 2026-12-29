@@ -3,20 +3,20 @@ class Target < ISM::Software
     def prepare
         super
 
-        deleteFileLine(path: "#{buildPath}src/Makefile",lineNumber: 63)
+        deleteFileLine(path: "#{sourcePath}/src/Makefile",lineNumber: 63)
     end
 
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
 
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end

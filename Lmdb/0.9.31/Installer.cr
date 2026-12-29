@@ -1,17 +1,11 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        @buildDirectoryNames["MainBuild"] = "libraries/liblmdb/"
-        super
-    end
-
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: "#{inSourceBuildPath}/libraries/liblmdb")
 
-        replaceFileText(path:       "#{buildPath}Makefile",
+        replaceFileText(path:       "#{inSourceBuildPath}/libraries/liblmdb/Makefile",
                         text:       "liblmdb.a",
                         newText:    "")
     end
@@ -20,7 +14,7 @@ class Target < ISM::Software
         super
 
         runMakeCommand( arguments:  "prefix=/usr DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       "#{inSourceBuildPath}/libraries/liblmdb")
     end
 
 end
