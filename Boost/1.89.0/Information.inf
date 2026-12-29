@@ -30,7 +30,7 @@ ALLOWEDLOCALTOOLS
     buildPhase: Configure
     commands:
         Bootstrap
-    phases: Build PrepareInstallation
+    phases: Build, PrepareInstallation
 ALLOWEDARGUMENTS
     tool: Bootstrap
     sequence: --prefix=${stagedPath}usr --with-python="${python}"
