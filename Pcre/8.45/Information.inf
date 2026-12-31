@@ -27,3 +27,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --disable-doc --enable-unicode-properties --enable-pcre16 --enable-pcre32 --enable-pcregrep-libz --enable-pcregrep-libbz2 --enable-pcretest-libreadline --disable-static
     phases: Configure
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

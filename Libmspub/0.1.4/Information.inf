@@ -31,3 +31,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --disable-static --disable-werror --without-docs
     phases: Configure
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

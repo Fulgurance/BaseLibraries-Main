@@ -39,3 +39,5 @@ OPTIONS
         @ProgrammingTools-Main:Swig>=4.1.1
     buildDependencies:
         @ProgrammingTools-Main:Swig>=4.1.1
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

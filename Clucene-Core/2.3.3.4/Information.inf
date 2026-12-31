@@ -22,3 +22,5 @@ OPTIONS
         @BaseLibraries-Main:Boost>=1.83.0
     buildDependencies:
         @BaseLibraries-Main:Boost>=1.83.0
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

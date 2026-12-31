@@ -29,3 +29,5 @@ OPTIONS
         @QtLibraries-Main:Qtbase[5]>=5.0.0
     buildDependencies:
         @QtLibraries-Main:Qtbase[5]>=5.0.0
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

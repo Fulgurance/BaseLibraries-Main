@@ -51,3 +51,5 @@ ALLOWEDARGUMENTS
     tool: Minizip
     sequence: --prefix=/usr --enable-shared --disable-static
     phases: Configure
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd

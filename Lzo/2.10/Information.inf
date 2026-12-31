@@ -27,3 +27,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --enable-shared --disable-static --disable-doc
     phases: Configure
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

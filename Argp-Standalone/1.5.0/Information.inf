@@ -15,3 +15,5 @@ BUILDDEPENDENCIES
     @ProgrammingTools-Main:Ninja
 PROVIDES
     name: Argp
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild
