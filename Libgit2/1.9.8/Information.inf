@@ -1,0 +1,26 @@
+NAME
+    Libgit2
+VERSION
+    1.9.8
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Provides a library for reading and managing Git repositories.
+WEBSITE
+    https://libgit2.org/
+DEPENDENCIES
+    @BaseLibraries-Main:Zlib
+    @BaseLibraries-Main:Pcre2
+    @SecuritySoftwares-Main:Openssl
+BUILDDEPENDENCIES
+    @BaseLibraries-Main:Zlib
+    @BaseLibraries-Main:Pcre2
+    @SecuritySoftwares-Main:Openssl
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd
