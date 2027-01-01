@@ -10,9 +10,11 @@ WEBSITE
     https://github.com/libarchive/libarchive
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+    @Archivers-Main:Xz>=5.6.3
     @Archivers-Main:Zstd
 BUILDDEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+    @Archivers-Main:Xz>=5.6.3
     @Archivers-Main:Zstd
     @Shells-Main:Bash
     @ProgrammingTools-Main:Binutils
